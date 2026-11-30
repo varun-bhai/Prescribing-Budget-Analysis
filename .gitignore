@@ -1,0 +1,15 @@
+.venv/
+node_modules
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+tmp/
+data/processed/*.sqlite
+dist/
+github_upload/
+**/.pbi/
+*.pbip.abf
+.env
+.env.*
+!.env.example

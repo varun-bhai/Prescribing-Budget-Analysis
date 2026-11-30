@@ -1,0 +1,784 @@
+{
+  "generated_at": "2026-11-14T07:56:41.436468+00:00",
+  "source": {
+    "publisher": "NHS Business Services Authority",
+    "dataset": "english-prescribing-dataset-epd-with-snomed-code",
+    "api_base": "https://opendata.nhsbsa.net/api/3/action/",
+    "dataset_url": "https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd-with-snomed-code",
+    "licence": "Open Government Licence 3.0",
+    "copyright_statement": "NHSBSA Copyright 2021-2026"
+  },
+  "cohort": {
+    "start_month": "2024-09",
+    "end_month": "2026-08",
+    "icb_code": "QOP",
+    "icb_name": "NHS GREATER MANCHESTER INTEGRATED CARE BOARD",
+    "chemical_names": [
+      "Atorvastatin",
+      "Simvastatin",
+      "Rosuvastatin calcium",
+      "Rosuvastatin",
+      "Pravastatin sodium",
+      "Fluvastatin sodium"
+    ],
+    "presentation_name_contains_any": [
+      "tablet",
+      "capsule"
+    ],
+    "scope": "Five statin monotherapies in oral solid presentations; combination products and liquids excluded. All practice types published under the selected ICB are retained."
+  },
+  "cohort_sha256": "2648a3c9dbbc988897ae95096a14b449bc4115cfe122ba0df506db89d9941e61",
+  "complete_configured_cohort": true,
+  "requested_start": "2024-09",
+  "requested_end": "2026-08",
+  "months": 24,
+  "total_rows": 435705,
+  "metadata_sha256": "f7e65fb68cf9edefc32a3c10a77de532b6f81cc15d6125c06b2696cbba6ab65f",
+  "config_sha256": "6f8e96b2748bbb9c085b174fe5083a232d620ffa8e4e7b1233282da927839e94",
+  "files": [
+    {
+      "month": "2024-09",
+      "path": "data/raw/epd_2024-09.json.gz",
+      "sha256": "96acae1999ba6e9814595575a8f9b25c9374bc47549866327d99f641d037c0fe",
+      "resource_id": "c6dddbdf-4c14-454a-813a-d7107ba19b5e",
+      "resource_name": "EPD_SNOMED_202409",
+      "rows": 18043,
+      "source_controls": {
+        "n_rows": 18043,
+        "sum_items": 396293.0,
+        "sum_total_quantity": 12938510.0,
+        "sum_nic": 618773.7899999997,
+        "sum_actual_cost": 510087.6765500004
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "396293",
+          "TOTAL_QUANTITY": "12938510",
+          "NIC": "618773.79",
+          "ACTUAL_COST": "510087.67655"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:55:24.034471+00:00"
+    },
+    {
+      "month": "2024-10",
+      "path": "data/raw/epd_2024-10.json.gz",
+      "sha256": "b8b6f8952fd6fe577cab7ae9421fedb47f3f73a9270d7a0ff1604597cdb75802",
+      "resource_id": "b6ffd144-89fc-4441-8aea-a868075422d9",
+      "resource_name": "EPD_SNOMED_202410",
+      "rows": 18257,
+      "source_controls": {
+        "n_rows": 18257,
+        "sum_items": 425094.0,
+        "sum_total_quantity": 13823671.0,
+        "sum_nic": 541293.06,
+        "sum_actual_cost": 449047.2560199999
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "425094",
+          "TOTAL_QUANTITY": "13823671",
+          "NIC": "541293.06",
+          "ACTUAL_COST": "449047.25602"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:55:21.830430+00:00"
+    },
+    {
+      "month": "2024-11",
+      "path": "data/raw/epd_2024-11.json.gz",
+      "sha256": "253301d25680307ee7c2966f9fb6a27018a6f7edfd503816fdb73cea892becf3",
+      "resource_id": "c3e59b61-7536-416e-8e0d-e98de219e551",
+      "resource_name": "EPD_SNOMED_202411",
+      "rows": 18085,
+      "source_controls": {
+        "n_rows": 18085,
+        "sum_items": 401932.0,
+        "sum_total_quantity": 13125364.0,
+        "sum_nic": 513984.6600000005,
+        "sum_actual_cost": 426076.10359000025
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "401932",
+          "TOTAL_QUANTITY": "13125364",
+          "NIC": "513984.66",
+          "ACTUAL_COST": "426076.10359"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:55:28.911857+00:00"
+    },
+    {
+      "month": "2024-12",
+      "path": "data/raw/epd_2024-12.json.gz",
+      "sha256": "970e1be9c40527a5b19bc698f9a2bf76fd5cbd58a24774be62d8ca05cdb1f122",
+      "resource_id": "ea96f43e-eccd-43ea-8455-c3d07519aa13",
+      "resource_name": "EPD_SNOMED_202412",
+      "rows": 18122,
+      "source_controls": {
+        "n_rows": 18122,
+        "sum_items": 416872.0,
+        "sum_total_quantity": 13609505.0,
+        "sum_nic": 533495.7700000003,
+        "sum_actual_cost": 442249.95456000016
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "416872",
+          "TOTAL_QUANTITY": "13609505",
+          "NIC": "533495.77",
+          "ACTUAL_COST": "442249.95456"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:55:38.254935+00:00"
+    },
+    {
+      "month": "2025-01",
+      "path": "data/raw/epd_2025-01.json.gz",
+      "sha256": "46c43aa17bf5ec4f1e66fde0889985c4eecd1485c9dd685335c58afa6072e3f0",
+      "resource_id": "05c959b8-a427-448c-b5ae-92d369f75da3",
+      "resource_name": "EPD_SNOMED_202501",
+      "rows": 18259,
+      "source_controls": {
+        "n_rows": 18259,
+        "sum_items": 426072.0,
+        "sum_total_quantity": 13871349.0,
+        "sum_nic": 456372.67,
+        "sum_actual_cost": 380904.9113800001
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "426072",
+          "TOTAL_QUANTITY": "13871349",
+          "NIC": "456372.67",
+          "ACTUAL_COST": "380904.91138"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:55:56.558422+00:00"
+    },
+    {
+      "month": "2025-02",
+      "path": "data/raw/epd_2025-02.json.gz",
+      "sha256": "426a8dfd9f2429d065d85f292f8279569b25221fa341b0603926224843c0ba4b",
+      "resource_id": "2ebdfb17-f6a4-4643-a94a-aa22a595309c",
+      "resource_name": "EPD_SNOMED_202502",
+      "rows": 17853,
+      "source_controls": {
+        "n_rows": 17853,
+        "sum_items": 381599.0,
+        "sum_total_quantity": 12397620.0,
+        "sum_nic": 408661.0699999998,
+        "sum_actual_cost": 341201.72307999997
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "381599",
+          "TOTAL_QUANTITY": "12397620",
+          "NIC": "408661.07",
+          "ACTUAL_COST": "341201.72308"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:55:52.833850+00:00"
+    },
+    {
+      "month": "2025-03",
+      "path": "data/raw/epd_2025-03.json.gz",
+      "sha256": "12dd0957ac8ec8663b2fa95fb6e06014d2193a185da5001aec1c17bbf0275e93",
+      "resource_id": "ea287041-1027-4062-9db9-040f48223b13",
+      "resource_name": "EPD_SNOMED_202503",
+      "rows": 18161,
+      "source_controls": {
+        "n_rows": 18161,
+        "sum_items": 409041.0,
+        "sum_total_quantity": 13281345.0,
+        "sum_nic": 439546.9899999999,
+        "sum_actual_cost": 367342.22677
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "409041",
+          "TOTAL_QUANTITY": "13281345",
+          "NIC": "439546.99",
+          "ACTUAL_COST": "367342.22677"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:56:09.225143+00:00"
+    },
+    {
+      "month": "2025-04",
+      "path": "data/raw/epd_2025-04.json.gz",
+      "sha256": "8d4999d7346a98a76ddde4b23c986010523db878c8d137bd522aafb1fc401b7a",
+      "resource_id": "a39bb2a2-189c-43ef-8783-2e77ccd794a0",
+      "resource_name": "EPD_SNOMED_202504",
+      "rows": 18073,
+      "source_controls": {
+        "n_rows": 18073,
+        "sum_items": 412871,
+        "sum_total_quantity": 13389447,
+        "sum_nic": 411776.87,
+        "sum_actual_cost": 344725.62247
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "412871",
+          "TOTAL_QUANTITY": "13389447",
+          "NIC": "411776.87",
+          "ACTUAL_COST": "344725.62247"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:00.242492+00:00"
+    },
+    {
+      "month": "2025-05",
+      "path": "data/raw/epd_2025-05.json.gz",
+      "sha256": "73c72e0ab98864623c3cab14f3e978caf691b11c84e73b714d180d3be0c58d2d",
+      "resource_id": "ede6bcf2-5d71-437f-a3fb-fc9817d7455c",
+      "resource_name": "EPD_SNOMED_202505",
+      "rows": 18233,
+      "source_controls": {
+        "n_rows": 18233,
+        "sum_items": 424593,
+        "sum_total_quantity": 13824527,
+        "sum_nic": 427284.42,
+        "sum_actual_cost": 357825.88676
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "424593",
+          "TOTAL_QUANTITY": "13824527",
+          "NIC": "427284.42",
+          "ACTUAL_COST": "357825.88676"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:07.107765+00:00"
+    },
+    {
+      "month": "2025-06",
+      "path": "data/raw/epd_2025-06.json.gz",
+      "sha256": "f5fa9b4e46be38c8761e5b641cc5124e4b5cd13aacd279531843c37d78d60f36",
+      "resource_id": "943c3b10-3999-475a-b6b7-d77e1fcf8e8a",
+      "resource_name": "EPD_SNOMED_202506",
+      "rows": 18071,
+      "source_controls": {
+        "n_rows": 18071,
+        "sum_items": 407893,
+        "sum_total_quantity": 13193957,
+        "sum_nic": 406663.53,
+        "sum_actual_cost": 340611.42654
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "407893",
+          "TOTAL_QUANTITY": "13193957",
+          "NIC": "406663.53",
+          "ACTUAL_COST": "340611.42654"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:02.683898+00:00"
+    },
+    {
+      "month": "2025-07",
+      "path": "data/raw/epd_2025-07.json.gz",
+      "sha256": "e79d868e005607a1afc5ab9ac7c7ea20c2fd95bc1c938592328864e963262046",
+      "resource_id": "a63c5618-2af4-479c-9ae1-a3227d620ceb",
+      "resource_name": "EPD_SNOMED_202507",
+      "rows": 18368,
+      "source_controls": {
+        "n_rows": 18368,
+        "sum_items": 440915,
+        "sum_total_quantity": 14292972,
+        "sum_nic": 412747.28,
+        "sum_actual_cost": 346947.52364
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "440915",
+          "TOTAL_QUANTITY": "14292972",
+          "NIC": "412747.28",
+          "ACTUAL_COST": "346947.52364"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:45.525149+00:00"
+    },
+    {
+      "month": "2025-08",
+      "path": "data/raw/epd_2025-08.json.gz",
+      "sha256": "3d38552ef4a53fa9074462b4eeec5779e5576449792bef7d42cce1ab567bbee8",
+      "resource_id": "1200d488-d175-4fbd-827d-149ba65ea104",
+      "resource_name": "EPD_SNOMED_202508",
+      "rows": 17902,
+      "source_controls": {
+        "n_rows": 17902,
+        "sum_items": 404803,
+        "sum_total_quantity": 13091619,
+        "sum_nic": 378022.52,
+        "sum_actual_cost": 317777.73856
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "404803",
+          "TOTAL_QUANTITY": "13091619",
+          "NIC": "378022.52",
+          "ACTUAL_COST": "317777.73856"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:17.774932+00:00"
+    },
+    {
+      "month": "2025-09",
+      "path": "data/raw/epd_2025-09.json.gz",
+      "sha256": "324c2ad87ed94782b09c71d9479bc885a3ed2f4b6d380b8b936e47e5c59d7a43",
+      "resource_id": "017e350f-c007-4d6f-8700-d8063e87a931",
+      "resource_name": "EPD_SNOMED_202509",
+      "rows": 18220,
+      "source_controls": {
+        "n_rows": 18220,
+        "sum_items": 426919,
+        "sum_total_quantity": 13810100,
+        "sum_nic": 399275.89,
+        "sum_actual_cost": 335732.90121
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "426919",
+          "TOTAL_QUANTITY": "13810100",
+          "NIC": "399275.89",
+          "ACTUAL_COST": "335732.90121"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:20.998266+00:00"
+    },
+    {
+      "month": "2025-10",
+      "path": "data/raw/epd_2025-10.json.gz",
+      "sha256": "0b1e2854571ec502a39017c0c46d8be87eb9b3e16bba6c3ab7f062828456829f",
+      "resource_id": "d28455b2-7373-4d4a-8577-b28973ddba00",
+      "resource_name": "EPD_SNOMED_202510",
+      "rows": 18265,
+      "source_controls": {
+        "n_rows": 18265,
+        "sum_items": 437229,
+        "sum_total_quantity": 14140464,
+        "sum_nic": 390566.42,
+        "sum_actual_cost": 328727.09382
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "437229",
+          "TOTAL_QUANTITY": "14140464",
+          "NIC": "390566.42",
+          "ACTUAL_COST": "328727.09382"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:45.953520+00:00"
+    },
+    {
+      "month": "2025-11",
+      "path": "data/raw/epd_2025-11.json.gz",
+      "sha256": "21d7f4c2ed3d55a338a19ad443fd8e42f0defd2891279dcb3f8aed0ad895d856",
+      "resource_id": "9ab2d5e6-76eb-4bbc-acc1-789952ae3454",
+      "resource_name": "EPD_SNOMED_202511",
+      "rows": 18034,
+      "source_controls": {
+        "n_rows": 18034,
+        "sum_items": 399536,
+        "sum_total_quantity": 12914995,
+        "sum_nic": 359599.71,
+        "sum_actual_cost": 303005.69705
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "399536",
+          "TOTAL_QUANTITY": "12914995",
+          "NIC": "359599.71",
+          "ACTUAL_COST": "303005.69705"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:35.492892+00:00"
+    },
+    {
+      "month": "2025-12",
+      "path": "data/raw/epd_2025-12.json.gz",
+      "sha256": "6b24b2969905cdb5f3abfbb041fea4f5281618a3820058e3143f05f25bd2a5bf",
+      "resource_id": "543255f3-3355-4fb1-b1f2-27daab6af721",
+      "resource_name": "EPD_SNOMED_202512",
+      "rows": 18346,
+      "source_controls": {
+        "n_rows": 18346,
+        "sum_items": 449193,
+        "sum_total_quantity": 14526429,
+        "sum_nic": 402309.66,
+        "sum_actual_cost": 338696.72128
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "449193",
+          "TOTAL_QUANTITY": "14526429",
+          "NIC": "402309.66",
+          "ACTUAL_COST": "338696.72128"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:52:50.858110+00:00"
+    },
+    {
+      "month": "2026-01",
+      "path": "data/raw/epd_2026-01.json.gz",
+      "sha256": "e96f0e59ab09f8f6e645326e54b1709483c16456d3bdbeec023bd6365739d9a3",
+      "resource_id": "55a20475-2b0a-4dd9-8adf-01558f97506c",
+      "resource_name": "EPD_SNOMED_202601",
+      "rows": 18182,
+      "source_controls": {
+        "n_rows": 18182,
+        "sum_items": 425531,
+        "sum_total_quantity": 13717976,
+        "sum_nic": 437153.83,
+        "sum_actual_cost": 385536.55941
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "425531",
+          "TOTAL_QUANTITY": "13717976",
+          "NIC": "437153.83",
+          "ACTUAL_COST": "385536.55941"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:53:22.156846+00:00"
+    },
+    {
+      "month": "2026-02",
+      "path": "data/raw/epd_2026-02.json.gz",
+      "sha256": "c495883ecf5a730e23d26e19ae80b238cce2f41c1f87be0710d025a3e3e3eaab",
+      "resource_id": "58d59946-4257-4677-bbe5-1a38d45aca5a",
+      "resource_name": "EPD_SNOMED_202602",
+      "rows": 17991,
+      "source_controls": {
+        "n_rows": 17991,
+        "sum_items": 394272,
+        "sum_total_quantity": 12686658,
+        "sum_nic": 405600.59,
+        "sum_actual_cost": 357920.55431
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "394272",
+          "TOTAL_QUANTITY": "12686658",
+          "NIC": "405600.59",
+          "ACTUAL_COST": "357920.55431"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:53:10.395025+00:00"
+    },
+    {
+      "month": "2026-03",
+      "path": "data/raw/epd_2026-03.json.gz",
+      "sha256": "0be36b233306c3daf2092b41fb026a76322c1ec4847fe65694deccb81fccf5ee",
+      "resource_id": "6b52baa3-c550-4b1d-8cd2-46d40d840353",
+      "resource_name": "EPD_SNOMED_202603",
+      "rows": 18329,
+      "source_controls": {
+        "n_rows": 18329,
+        "sum_items": 436972,
+        "sum_total_quantity": 14074047,
+        "sum_nic": 426585.98,
+        "sum_actual_cost": 373950.71395
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "436972",
+          "TOTAL_QUANTITY": "14074047",
+          "NIC": "426585.98",
+          "ACTUAL_COST": "373950.71395"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:53:05.543503+00:00"
+    },
+    {
+      "month": "2026-04",
+      "path": "data/raw/epd_2026-04.json.gz",
+      "sha256": "c77544aaf3b74084824da245e27c457353a83bcab8e7e29c06b05c7938fd07c1",
+      "resource_id": "295552db-9708-4d22-b421-a1ce3e1fa5ea",
+      "resource_name": "EPD_SNOMED_202604",
+      "rows": 18181,
+      "source_controls": {
+        "n_rows": 18181,
+        "sum_items": 425512,
+        "sum_total_quantity": 13696521,
+        "sum_nic": 417641.38,
+        "sum_actual_cost": 363603.76744
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "425512",
+          "TOTAL_QUANTITY": "13696521",
+          "NIC": "417641.38",
+          "ACTUAL_COST": "363603.76744"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:53:22.122597+00:00"
+    },
+    {
+      "month": "2026-05",
+      "path": "data/raw/epd_2026-05.json.gz",
+      "sha256": "98741c1ccf0d73c3b101d1787b4a1d81565f8ae045b7cf5661a39b3e0eb86d7c",
+      "resource_id": "004d6f4e-9881-4312-82dc-094f9a543885",
+      "resource_name": "EPD_SNOMED_202605",
+      "rows": 18136,
+      "source_controls": {
+        "n_rows": 18136,
+        "sum_items": 414786,
+        "sum_total_quantity": 13360083,
+        "sum_nic": 398782.05,
+        "sum_actual_cost": 346427.31006
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "414786",
+          "TOTAL_QUANTITY": "13360083",
+          "NIC": "398782.05",
+          "ACTUAL_COST": "346427.31006"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:53:25.635429+00:00"
+    },
+    {
+      "month": "2026-06",
+      "path": "data/raw/epd_2026-06.json.gz",
+      "sha256": "ca812e807b77a3993da63ea137358f15f5a58e781a5fad13eeefeb185a4a834b",
+      "resource_id": "72d8b075-0e68-4008-aba2-13e62422824a",
+      "resource_name": "EPD_SNOMED_202606",
+      "rows": 18238,
+      "source_controls": {
+        "n_rows": 18238,
+        "sum_items": 435169,
+        "sum_total_quantity": 13974976,
+        "sum_nic": 418598.15,
+        "sum_actual_cost": 368171.1299
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "435169",
+          "TOTAL_QUANTITY": "13974976",
+          "NIC": "418598.15",
+          "ACTUAL_COST": "368171.12990"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:53:37.318542+00:00"
+    },
+    {
+      "month": "2026-07",
+      "path": "data/raw/epd_2026-07.json.gz",
+      "sha256": "5284655d5def148282668dcb0d9f0d3f25f5c96d99a02be5d00ac4bc416135fb",
+      "resource_id": "31ae0413-fa45-4fe4-9a76-e884659b4936",
+      "resource_name": "EPD_SNOMED_202607",
+      "rows": 18413,
+      "source_controls": {
+        "n_rows": 18413,
+        "sum_items": 453762,
+        "sum_total_quantity": 14574125,
+        "sum_nic": 492806.28,
+        "sum_actual_cost": 417786.99355
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "453762",
+          "TOTAL_QUANTITY": "14574125",
+          "NIC": "492806.28",
+          "ACTUAL_COST": "417786.99355"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:53:42.316720+00:00"
+    },
+    {
+      "month": "2026-08",
+      "path": "data/raw/epd_2026-08.json.gz",
+      "sha256": "a96c7ff2d20e57c462fb9d0fe4c77afc48e2ffd79c141c928dc6671d0d181ba7",
+      "resource_id": "30b74257-9912-4b54-8990-8eec2a4b7f14",
+      "resource_name": "EPD_SNOMED_202608",
+      "rows": 17943,
+      "source_controls": {
+        "n_rows": 17943,
+        "sum_items": 410430,
+        "sum_total_quantity": 13098430,
+        "sum_nic": 444483.4,
+        "sum_actual_cost": 377101.41723
+      },
+      "reconciliation": {
+        "checks": {
+          "row_count": true,
+          "ITEMS": true,
+          "TOTAL_QUANTITY": true,
+          "NIC": true,
+          "ACTUAL_COST": true
+        },
+        "computed_totals": {
+          "ITEMS": "410430",
+          "TOTAL_QUANTITY": "13098430",
+          "NIC": "444483.40",
+          "ACTUAL_COST": "377101.41723"
+        }
+      },
+      "retrieved_at": "2026-11-14T07:53:53.588376+00:00"
+    }
+  ]
+}

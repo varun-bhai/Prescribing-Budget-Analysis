@@ -1,0 +1,162 @@
+{
+  "status": "passed",
+  "verified_on": "2026-11-19",
+  "browser": "Codex in-app browser",
+  "preview": "localhost-only HTTP; source is self-contained HTML",
+  "scope_cost_combinations": [
+    {
+      "scope": "All five statins",
+      "basis": "actual_cost",
+      "base": "\u00a34,624,798.05",
+      "bridgeBars": 9,
+      "change": "-\u00a3328,137.19 \u00b7 decrease",
+      "current": "\u00a34,296,660.86",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a3328,137.19Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "All five statins",
+      "basis": "nic",
+      "base": "\u00a35,548,622.63",
+      "bridgeBars": 9,
+      "change": "-\u00a3555,219.29 \u00b7 decrease",
+      "current": "\u00a34,993,403.34",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a3555,219.29Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Atorvastatin",
+      "basis": "actual_cost",
+      "base": "\u00a33,475,642.49",
+      "bridgeBars": 9,
+      "change": "-\u00a3514,918.76 \u00b7 decrease",
+      "current": "\u00a32,960,723.73",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a3514,918.76Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Atorvastatin",
+      "basis": "nic",
+      "base": "\u00a34,167,951.59",
+      "bridgeBars": 9,
+      "change": "-\u00a3655,624.32 \u00b7 decrease",
+      "current": "\u00a33,512,327.27",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a3655,624.32Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Fluvastatin",
+      "basis": "actual_cost",
+      "base": "\u00a318,760.33",
+      "bridgeBars": 9,
+      "change": "-\u00a31,819.03 \u00b7 decrease",
+      "current": "\u00a316,941.30",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a31,819.03Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Fluvastatin",
+      "basis": "nic",
+      "base": "\u00a321,853.35",
+      "bridgeBars": 9,
+      "change": "-\u00a31,672.50 \u00b7 decrease",
+      "current": "\u00a320,180.85",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a31,672.50Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Pravastatin",
+      "basis": "actual_cost",
+      "base": "\u00a3189,731.16",
+      "bridgeBars": 9,
+      "change": "-\u00a350,861.84 \u00b7 decrease",
+      "current": "\u00a3138,869.32",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a350,861.84Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Pravastatin",
+      "basis": "nic",
+      "base": "\u00a3233,083.61",
+      "bridgeBars": 9,
+      "change": "-\u00a363,411.71 \u00b7 decrease",
+      "current": "\u00a3169,671.90",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a363,411.71Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Rosuvastatin",
+      "basis": "actual_cost",
+      "base": "\u00a3390,942.00",
+      "bridgeBars": 9,
+      "change": "+\u00a3343,153.30 \u00b7 increase",
+      "current": "\u00a3734,095.31",
+      "monthPoints": 24,
+      "residual": "Allocated change+\u00a3343,153.30Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Rosuvastatin",
+      "basis": "nic",
+      "base": "\u00a3461,061.30",
+      "bridgeBars": 9,
+      "change": "+\u00a3314,835.51 \u00b7 increase",
+      "current": "\u00a3775,896.81",
+      "monthPoints": 24,
+      "residual": "Allocated change+\u00a3314,835.51Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Simvastatin",
+      "basis": "actual_cost",
+      "base": "\u00a3549,722.06",
+      "bridgeBars": 9,
+      "change": "-\u00a3103,690.87 \u00b7 decrease",
+      "current": "\u00a3446,031.20",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a3103,690.87Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    },
+    {
+      "scope": "Simvastatin",
+      "basis": "nic",
+      "base": "\u00a3664,672.78",
+      "bridgeBars": 9,
+      "change": "-\u00a3149,346.27 \u00b7 decrease",
+      "current": "\u00a3515,326.51",
+      "monthPoints": 24,
+      "residual": "Allocated change-\u00a3149,346.27Sum of the displayed components.Reconciliation residual\u00a30.00Observed change less allocated change, before display rounding."
+    }
+  ],
+  "empty_search": {
+    "practiceMessage": "No practices match this search.",
+    "practices": "0 of 523 practices shown. Search affects this table only.",
+    "productMessage": "No presentations match this search.",
+    "products": "0 of 80 presentations shown. Search affects this table only."
+  },
+  "matching_search": {
+    "practiceRow": "THE ROYTON & CROMPTON FAMILY PRACTICEP8501341,02540,925\u00a341,661.02\u00a351,949.93+\u00a310,288.91",
+    "practices": "1 of 523 practices shown. Search affects this table only.",
+    "productRow": "Atorvastatin 20mg tabletsSNOMED:39733011000001106 \u00b7 Atorvastatin1,942,1872,037,315\u00a31,484,750.66\u00a31,275,089.16-\u00a3209,661.50",
+    "products": "1 of 80 presentations shown. Search affects this table only."
+  },
+  "quality": {
+    "rows": 193,
+    "selectedTab": "Data & validation",
+    "summary": "193 / 193checks passed"
+  },
+  "console_errors": [],
+  "views_checked": [
+    "Overview",
+    "Cost drivers",
+    "Products & practices",
+    "Data & validation"
+  ],
+  "screenshots": [
+    "screenshots/dashboard-overview.png",
+    "screenshots/dashboard-drivers.png",
+    "screenshots/dashboard-investigation.png",
+    "screenshots/dashboard-validation.png"
+  ],
+  "visual_review": "Overview, cost-driver bridge and filtered investigation full-page screenshots reviewed at the available browser size. No clipped content or blank charts observed.",
+  "limits": "Representative interactions and available desktop viewport only. File URL launch, print layout, every device and native CSV download were not reviewed. CSV content/event logic is checked separately by the Node DOM harness.",
+  "html_sha256": "b39f90cccca7c0978c2f8e9d86846e53e89956a5b8f0579f9ce4d3d9dc04b090",
+  "independent_totals_comparison": "All 12 browser-rendered scope/cost combinations match metrics.json or chemical_cost_changes.csv within rounding tolerance; 24 monthly points and nine bridge bars per selection."
+}

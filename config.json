@@ -1,0 +1,32 @@
+{
+  "project_title": "Prescribing Budget Analysis: Greater Manchester Statins",
+  "author": "Vishal",
+  "currency": "GBP",
+  "source": {
+    "publisher": "NHS Business Services Authority",
+    "dataset": "english-prescribing-dataset-epd-with-snomed-code",
+    "api_base": "https://opendata.nhsbsa.net/api/3/action/",
+    "dataset_url": "https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd-with-snomed-code",
+    "licence": "Open Government Licence 3.0",
+    "copyright_statement": "NHSBSA Copyright 2021-2026"
+  },
+  "cohort": {
+    "start_month": "2024-09",
+    "end_month": "2026-08",
+    "icb_code": "QOP",
+    "icb_name": "NHS GREATER MANCHESTER INTEGRATED CARE BOARD",
+    "chemical_names": ["Atorvastatin", "Simvastatin", "Rosuvastatin calcium", "Rosuvastatin", "Pravastatin sodium", "Fluvastatin sodium"],
+    "presentation_name_contains_any": ["tablet", "capsule"],
+    "scope": "Five statin monotherapies in oral solid presentations; combination products and liquids excluded. All practice types published under the selected ICB are retained."
+  },
+  "analysis": {
+    "baseline_start": "2024-09",
+    "baseline_end": "2025-08",
+    "comparison_start": "2025-09",
+    "comparison_end": "2026-08",
+    "primary_cost_field": "ACTUAL_COST",
+    "secondary_cost_field": "NIC"
+  },
+  "acquisition": {"page_size": 10000, "workers": 3, "timeout_seconds": 120, "max_attempts": 4},
+  "raw_fields": ["YEAR_MONTH", "ICB_CODE", "ICB_NAME", "PCO_CODE", "PCO_NAME", "PRACTICE_CODE", "PRACTICE_NAME", "BNF_CHEMICAL_SUBSTANCE_CODE", "BNF_CHEMICAL_SUBSTANCE", "BNF_PRESENTATION_CODE", "BNF_PRESENTATION_NAME", "QUANTITY", "ITEMS", "TOTAL_QUANTITY", "ADQ_USAGE", "NIC", "ACTUAL_COST", "UNIDENTIFIED", "SNOMED_CODE"]
+}

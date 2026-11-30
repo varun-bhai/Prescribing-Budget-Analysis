@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "verified_on": "2026-11-19",
+  "archive_file_hashes_verified": 88,
+  "local_markdown_links": "all resolve",
+  "fresh_offline_rebuild": true,
+  "metrics_exactly_match": true,
+  "matching_csv_outputs": 9,
+  "fresh_independent_checks": 193,
+  "fresh_tests": {
+    "tests": 30,
+    "failures": 0,
+    "errors": 0
+  },
+  "all_notebook_code_cells_executed": 16,
+  "notebook_error_outputs": 0,
+  "derived_database_excluded": true,
+  "html_dashboard_included": true,
+  "excel_workbook_included": true,
+  "default_cost_basis": "actual_cost",
+  "dashboard_scope_cost_comparisons": 12,
+  "deferred_prototypes_excluded": true,
+  "environment": "Isolated extracted source tree using the same tested Python environment.",
+  "limits": "Workbook recalculation evidence is from the saved Artifact Tool review; native Excel execution and hosted CI were not performed."
+}

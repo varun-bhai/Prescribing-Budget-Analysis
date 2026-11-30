@@ -1,0 +1,5567 @@
+{
+  "meta": {
+    "title": "Prescribing Budget Analysis: Greater Manchester Statins",
+    "author": "Vishal",
+    "icb": "NHS GREATER MANCHESTER INTEGRATED CARE BOARD",
+    "base_period": "2024-09 to 2025-08",
+    "current_period": "2025-09 to 2026-08",
+    "extracted_at": "2026-11-14T07:56:09.225143+00:00",
+    "source_url": "https://opendata.nhsbsa.net/dataset/english-prescribing-dataset-epd-with-snomed-code",
+    "counts": {
+      "source_rows": 435705,
+      "months": 24,
+      "practices": 523,
+      "presentations": 80,
+      "snomed_fallback_rows": 0,
+      "identical_rows": 0,
+      "bnf_codes": 44
+    }
+  },
+  "monthly": [
+    {
+      "month": "2024-09",
+      "items": 396293.0,
+      "nic": 618773.79,
+      "actual_cost": 510087.67655
+    },
+    {
+      "month": "2024-10",
+      "items": 425094.0,
+      "nic": 541293.06,
+      "actual_cost": 449047.25602000003
+    },
+    {
+      "month": "2024-11",
+      "items": 401932.0,
+      "nic": 513984.66,
+      "actual_cost": 426076.10359
+    },
+    {
+      "month": "2024-12",
+      "items": 416872.0,
+      "nic": 533495.77,
+      "actual_cost": 442249.95456
+    },
+    {
+      "month": "2025-01",
+      "items": 426072.0,
+      "nic": 456372.67,
+      "actual_cost": 380904.91138
+    },
+    {
+      "month": "2025-02",
+      "items": 381599.0,
+      "nic": 408661.07,
+      "actual_cost": 341201.72307999997
+    },
+    {
+      "month": "2025-03",
+      "items": 409041.0,
+      "nic": 439546.99,
+      "actual_cost": 367342.22677
+    },
+    {
+      "month": "2025-04",
+      "items": 412871.0,
+      "nic": 411776.87,
+      "actual_cost": 344725.62247
+    },
+    {
+      "month": "2025-05",
+      "items": 424593.0,
+      "nic": 427284.42000000004,
+      "actual_cost": 357825.88676
+    },
+    {
+      "month": "2025-06",
+      "items": 407893.0,
+      "nic": 406663.53,
+      "actual_cost": 340611.42654
+    },
+    {
+      "month": "2025-07",
+      "items": 440915.0,
+      "nic": 412747.28,
+      "actual_cost": 346947.52364
+    },
+    {
+      "month": "2025-08",
+      "items": 404803.0,
+      "nic": 378022.52,
+      "actual_cost": 317777.73856
+    },
+    {
+      "month": "2025-09",
+      "items": 426919.0,
+      "nic": 399275.89,
+      "actual_cost": 335732.90121
+    },
+    {
+      "month": "2025-10",
+      "items": 437229.0,
+      "nic": 390566.42000000004,
+      "actual_cost": 328727.09382
+    },
+    {
+      "month": "2025-11",
+      "items": 399536.0,
+      "nic": 359599.71,
+      "actual_cost": 303005.69705
+    },
+    {
+      "month": "2025-12",
+      "items": 449193.0,
+      "nic": 402309.66000000003,
+      "actual_cost": 338696.72128
+    },
+    {
+      "month": "2026-01",
+      "items": 425531.0,
+      "nic": 437153.83,
+      "actual_cost": 385536.55941
+    },
+    {
+      "month": "2026-02",
+      "items": 394272.0,
+      "nic": 405600.59,
+      "actual_cost": 357920.55431000004
+    },
+    {
+      "month": "2026-03",
+      "items": 436972.0,
+      "nic": 426585.98,
+      "actual_cost": 373950.71395
+    },
+    {
+      "month": "2026-04",
+      "items": 425512.0,
+      "nic": 417641.38,
+      "actual_cost": 363603.76744
+    },
+    {
+      "month": "2026-05",
+      "items": 414786.0,
+      "nic": 398782.05,
+      "actual_cost": 346427.31006
+    },
+    {
+      "month": "2026-06",
+      "items": 435169.0,
+      "nic": 418598.15,
+      "actual_cost": 368171.1299
+    },
+    {
+      "month": "2026-07",
+      "items": 453762.0,
+      "nic": 492806.28,
+      "actual_cost": 417786.99355
+    },
+    {
+      "month": "2026-08",
+      "items": 410430.0,
+      "nic": 444483.4,
+      "actual_cost": 377101.41723
+    }
+  ],
+  "products": [
+    {
+      "code": "SNOMED:108111000001106",
+      "name": "Zocor 10mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0BBAAAA",
+      "snomed_code": "108111000001106",
+      "base_items": 22.0,
+      "base_total_quantity": 1008.0,
+      "base_nic": 649.08,
+      "base_actual_cost": 616.90887,
+      "current_items": 10.0,
+      "current_total_quantity": 560.0,
+      "current_nic": 360.6,
+      "current_actual_cost": 342.74472000000003
+    },
+    {
+      "code": "SNOMED:11410411000001102",
+      "name": "Pravastatin 10mg tablets",
+      "chemical": "Pravastatin",
+      "bnf_code": "0212000X0AAAAAA",
+      "snomed_code": "11410411000001102",
+      "base_items": 1.0,
+      "base_total_quantity": 28.0,
+      "base_nic": 1.66,
+      "base_actual_cost": 1.58946,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:19719311000001104",
+      "name": "Lipitor 10mg chewable tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0BBAEAL",
+      "snomed_code": "19719311000001104",
+      "base_items": 18.0,
+      "base_total_quantity": 680.0,
+      "base_nic": 312.8,
+      "base_actual_cost": 298.7879,
+      "current_items": 13.0,
+      "current_total_quantity": 500.0,
+      "current_nic": 230.0,
+      "current_actual_cost": 219.68658
+    },
+    {
+      "code": "SNOMED:19719611000001109",
+      "name": "Lipitor 20mg chewable tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0BBAFAM",
+      "snomed_code": "19719611000001109",
+      "base_items": 91.0,
+      "base_total_quantity": 3998.0,
+      "base_nic": 3518.24,
+      "base_actual_cost": 3346.20482,
+      "current_items": 90.0,
+      "current_total_quantity": 3568.0,
+      "current_nic": 3139.8399999999997,
+      "current_actual_cost": 2985.65652
+    },
+    {
+      "code": "SNOMED:19722411000001106",
+      "name": "Atorvastatin 10mg chewable tablets sugar free",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAALAL",
+      "snomed_code": "19722411000001106",
+      "base_items": 393.0,
+      "base_total_quantity": 11928.0,
+      "base_nic": 5486.88,
+      "base_actual_cost": 5239.80177,
+      "current_items": 560.0,
+      "current_total_quantity": 17963.0,
+      "current_nic": 8262.98,
+      "current_actual_cost": 7887.35915
+    },
+    {
+      "code": "SNOMED:19722511000001105",
+      "name": "Atorvastatin 20mg chewable tablets sugar free",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAAMAM",
+      "snomed_code": "19722511000001105",
+      "base_items": 1861.0,
+      "base_total_quantity": 75925.0,
+      "base_nic": 66814.0,
+      "base_actual_cost": 63606.06544,
+      "current_items": 2059.0,
+      "current_total_quantity": 82448.0,
+      "current_nic": 72554.23999999999,
+      "current_actual_cost": 69056.48185
+    },
+    {
+      "code": "SNOMED:20491911000001107",
+      "name": "Atorvastatin 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAABAB",
+      "snomed_code": "20491911000001107",
+      "base_items": 1.0,
+      "base_total_quantity": 56.0,
+      "base_nic": 1.34,
+      "base_actual_cost": 1.28546,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:20492811000001106",
+      "name": "Atorvastatin 10mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAAAAA",
+      "snomed_code": "20492811000001106",
+      "base_items": 101.0,
+      "base_total_quantity": 3500.0,
+      "base_nic": 52.25,
+      "base_actual_cost": 50.89063,
+      "current_items": 85.0,
+      "current_total_quantity": 2912.0,
+      "current_nic": 37.47,
+      "current_actual_cost": 36.65615
+    },
+    {
+      "code": "SNOMED:20494411000001102",
+      "name": "Atorvastatin 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAABAB",
+      "snomed_code": "20494411000001102",
+      "base_items": 191.0,
+      "base_total_quantity": 8156.0,
+      "base_nic": 145.59,
+      "base_actual_cost": 142.68092000000001,
+      "current_items": 122.0,
+      "current_total_quantity": 5264.0,
+      "current_nic": 105.42,
+      "current_actual_cost": 101.67836
+    },
+    {
+      "code": "SNOMED:20494711000001108",
+      "name": "Atorvastatin 40mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAACAC",
+      "snomed_code": "20494711000001108",
+      "base_items": 63.0,
+      "base_total_quantity": 2296.0,
+      "base_nic": 58.62,
+      "base_actual_cost": 56.47101,
+      "current_items": 56.0,
+      "current_total_quantity": 2100.0,
+      "current_nic": 54.75,
+      "current_actual_cost": 52.71505
+    },
+    {
+      "code": "SNOMED:20495411000001101",
+      "name": "Atorvastatin 80mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAADAD",
+      "snomed_code": "20495411000001101",
+      "base_items": 17.0,
+      "base_total_quantity": 700.0,
+      "base_nic": 37.5,
+      "base_actual_cost": 35.83615,
+      "current_items": 13.0,
+      "current_total_quantity": 532.0,
+      "current_nic": 25.46,
+      "current_actual_cost": 24.35206
+    },
+    {
+      "code": "SNOMED:20496611000001108",
+      "name": "Atorvastatin 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAABAB",
+      "snomed_code": "20496611000001108",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 1.0,
+      "current_total_quantity": 56.0,
+      "current_nic": 0.76,
+      "current_actual_cost": 0.73454
+    },
+    {
+      "code": "SNOMED:20528511000001106",
+      "name": "Atorvastatin 30mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAANAN",
+      "snomed_code": "20528511000001106",
+      "base_items": 328.0,
+      "base_total_quantity": 11482.0,
+      "base_nic": 4395.5,
+      "base_actual_cost": 3520.55244,
+      "current_items": 359.0,
+      "current_total_quantity": 11848.0,
+      "current_nic": 1575.52,
+      "current_actual_cost": 1264.37845
+    },
+    {
+      "code": "SNOMED:20528611000001105",
+      "name": "Atorvastatin 60mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAAPAP",
+      "snomed_code": "20528611000001105",
+      "base_items": 1878.0,
+      "base_total_quantity": 53303.0,
+      "base_nic": 20268.12,
+      "base_actual_cost": 16270.78742,
+      "current_items": 2263.0,
+      "current_total_quantity": 62902.0,
+      "current_nic": 10303.380000000001,
+      "current_actual_cost": 8996.40142
+    },
+    {
+      "code": "SNOMED:20982411000001108",
+      "name": "Atorvastatin 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAABAB",
+      "snomed_code": "20982411000001108",
+      "base_items": 4.0,
+      "base_total_quantity": 112.0,
+      "base_nic": 98.56,
+      "base_actual_cost": 93.68564,
+      "current_items": 12.0,
+      "current_total_quantity": 504.0,
+      "current_nic": 443.52,
+      "current_actual_cost": 421.55975
+    },
+    {
+      "code": "SNOMED:22941511000001103",
+      "name": "Atorvastatin 80mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAADAD",
+      "snomed_code": "22941511000001103",
+      "base_items": 1.0,
+      "base_total_quantity": 28.0,
+      "base_nic": 1.34,
+      "base_actual_cost": 1.28544,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:232011000001102",
+      "name": "Lipitor 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0BBABAB",
+      "snomed_code": "232011000001102",
+      "base_items": 1531.0,
+      "base_total_quantity": 63524.0,
+      "base_nic": 55901.12,
+      "base_actual_cost": 53135.20437,
+      "current_items": 1396.0,
+      "current_total_quantity": 61403.0,
+      "current_nic": 54034.64,
+      "current_actual_cost": 51362.61509
+    },
+    {
+      "code": "SNOMED:35027611000001103",
+      "name": "Rosuvastatin 5mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAADAD",
+      "snomed_code": "35027611000001103",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 2.0,
+      "current_total_quantity": 84.0,
+      "current_nic": 1.7999999999999998,
+      "current_actual_cost": 1.73508
+    },
+    {
+      "code": "SNOMED:35028211000001101",
+      "name": "Rosuvastatin 20mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAABAB",
+      "snomed_code": "35028211000001101",
+      "base_items": 6.0,
+      "base_total_quantity": 336.0,
+      "base_nic": 17.9,
+      "base_actual_cost": 17.0795,
+      "current_items": 6.0,
+      "current_total_quantity": 308.0,
+      "current_nic": 17.87,
+      "current_actual_cost": 17.25341
+    },
+    {
+      "code": "SNOMED:35028611000001104",
+      "name": "Rosuvastatin 10mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAAAA",
+      "snomed_code": "35028611000001104",
+      "base_items": 12.0,
+      "base_total_quantity": 336.0,
+      "base_nic": 12.81,
+      "base_actual_cost": 12.31847,
+      "current_items": 24.0,
+      "current_total_quantity": 672.0,
+      "current_nic": 59.45,
+      "current_actual_cost": 56.78463
+    },
+    {
+      "code": "SNOMED:35034411000001109",
+      "name": "Rosuvastatin 10mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAAAA",
+      "snomed_code": "35034411000001109",
+      "base_items": 1.0,
+      "base_total_quantity": 28.0,
+      "base_nic": 1.27,
+      "base_actual_cost": 1.21889,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:36566411000001105",
+      "name": "Fluvastatin 80mg modified-release tablets",
+      "chemical": "Fluvastatin",
+      "bnf_code": "0212000M0AAADAD",
+      "snomed_code": "36566411000001105",
+      "base_items": 355.0,
+      "base_total_quantity": 11653.0,
+      "base_nic": 7990.63,
+      "base_actual_cost": 7601.501389999999,
+      "current_items": 243.0,
+      "current_total_quantity": 7112.0,
+      "current_nic": 4876.799999999999,
+      "current_actual_cost": 4643.8344
+    },
+    {
+      "code": "SNOMED:36566711000001104",
+      "name": "Atorvastatin 40mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAACAC",
+      "snomed_code": "36566711000001104",
+      "base_items": 1.0,
+      "base_total_quantity": 56.0,
+      "base_nic": 1.54,
+      "base_actual_cost": 1.47546,
+      "current_items": 3.0,
+      "current_total_quantity": 168.0,
+      "current_nic": 6.16,
+      "current_actual_cost": 5.8900500000000005
+    },
+    {
+      "code": "SNOMED:36954411000001103",
+      "name": "Atorvastatin 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAABAB",
+      "snomed_code": "36954411000001103",
+      "base_items": 3.0,
+      "base_total_quantity": 84.0,
+      "base_nic": 45.0,
+      "base_actual_cost": 42.786370000000005,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:39480011000001100",
+      "name": "Rosuvastatin 5mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAADAD",
+      "snomed_code": "39480011000001100",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 1.0,
+      "current_total_quantity": 84.0,
+      "current_nic": 25.56,
+      "current_actual_cost": 24.29838
+    },
+    {
+      "code": "SNOMED:39693011000001106",
+      "name": "Fluvastatin 20mg capsules",
+      "chemical": "Fluvastatin",
+      "bnf_code": "0212000M0AAAAAA",
+      "snomed_code": "39693011000001106",
+      "base_items": 1223.0,
+      "base_total_quantity": 43766.0,
+      "base_nic": 6512.92,
+      "base_actual_cost": 5239.39636,
+      "current_items": 1254.0,
+      "current_total_quantity": 47795.0,
+      "current_nic": 7071.79,
+      "current_actual_cost": 5682.74286
+    },
+    {
+      "code": "SNOMED:39693111000001107",
+      "name": "Fluvastatin 40mg capsules",
+      "chemical": "Fluvastatin",
+      "bnf_code": "0212000M0AAABAB",
+      "snomed_code": "39693111000001107",
+      "base_items": 1234.0,
+      "base_total_quantity": 41965.0,
+      "base_nic": 7349.8,
+      "base_actual_cost": 5919.4355000000005,
+      "current_items": 972.0,
+      "current_total_quantity": 35700.0,
+      "current_nic": 8232.26,
+      "current_actual_cost": 6614.72177
+    },
+    {
+      "code": "SNOMED:39695411000001103",
+      "name": "Atorvastatin 10mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAAAAA",
+      "snomed_code": "39695411000001103",
+      "base_items": 322954.0,
+      "base_total_quantity": 11278364.0,
+      "base_nic": 288860.7,
+      "base_actual_cost": 239116.10027,
+      "current_items": 306421.0,
+      "current_total_quantity": 10624162.0,
+      "current_nic": 211827.40000000002,
+      "current_actual_cost": 177333.11017
+    },
+    {
+      "code": "SNOMED:39733011000001106",
+      "name": "Atorvastatin 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAABAB",
+      "snomed_code": "39733011000001106",
+      "base_items": 1942187.0,
+      "base_total_quantity": 65609071.0,
+      "base_nic": 1795121.52,
+      "base_actual_cost": 1484750.65503,
+      "current_items": 2037315.0,
+      "current_total_quantity": 68561619.0,
+      "current_nic": 1529036.56,
+      "current_actual_cost": 1275089.15789
+    },
+    {
+      "code": "SNOMED:39733111000001107",
+      "name": "Atorvastatin 40mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAACAC",
+      "snomed_code": "39733111000001107",
+      "base_items": 945679.0,
+      "base_total_quantity": 29506771.0,
+      "base_nic": 921861.66,
+      "base_actual_cost": 767039.75333,
+      "current_items": 989523.0,
+      "current_total_quantity": 30612743.0,
+      "current_nic": 778499.4299999999,
+      "current_actual_cost": 654393.70067
+    },
+    {
+      "code": "SNOMED:39733211000001101",
+      "name": "Atorvastatin 80mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAADAD",
+      "snomed_code": "39733211000001101",
+      "base_items": 646334.0,
+      "base_total_quantity": 17780455.0,
+      "base_nic": 927206.88,
+      "base_actual_cost": 764970.58627,
+      "current_items": 708832.0,
+      "current_total_quantity": 19149485.0,
+      "current_nic": 767742.66,
+      "current_actual_cost": 640697.79268
+    },
+    {
+      "code": "SNOMED:39824711000001105",
+      "name": "Rosuvastatin 10mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAGAG",
+      "snomed_code": "39824711000001105",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 3.0,
+      "current_total_quantity": 112.0,
+      "current_nic": 38.16,
+      "current_actual_cost": 36.29172
+    },
+    {
+      "code": "SNOMED:39832311000001101",
+      "name": "Rosuvastatin 10mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAGAG",
+      "snomed_code": "39832311000001101",
+      "base_items": 975.0,
+      "base_total_quantity": 30990.0,
+      "base_nic": 11013.92,
+      "base_actual_cost": 10488.16193,
+      "current_items": 1135.0,
+      "current_total_quantity": 37867.0,
+      "current_nic": 13383.529999999999,
+      "current_actual_cost": 12738.52502
+    },
+    {
+      "code": "SNOMED:39832411000001108",
+      "name": "Rosuvastatin 20mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAHAH",
+      "snomed_code": "39832411000001108",
+      "base_items": 512.0,
+      "base_total_quantity": 15408.0,
+      "base_nic": 7205.83,
+      "base_actual_cost": 6862.08503,
+      "current_items": 639.0,
+      "current_total_quantity": 18665.0,
+      "current_nic": 8838.12,
+      "current_actual_cost": 8417.977719999999
+    },
+    {
+      "code": "SNOMED:39832511000001107",
+      "name": "Rosuvastatin 40mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAIAI",
+      "snomed_code": "39832511000001107",
+      "base_items": 116.0,
+      "base_total_quantity": 4312.0,
+      "base_nic": 2437.38,
+      "base_actual_cost": 2316.98693,
+      "current_items": 164.0,
+      "current_total_quantity": 5656.0,
+      "current_nic": 3151.04,
+      "current_actual_cost": 2996.79311
+    },
+    {
+      "code": "SNOMED:39832611000001106",
+      "name": "Rosuvastatin 5mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAFAF",
+      "snomed_code": "39832611000001106",
+      "base_items": 1231.0,
+      "base_total_quantity": 44118.0,
+      "base_nic": 13970.07,
+      "base_actual_cost": 13290.32311,
+      "current_items": 1458.0,
+      "current_total_quantity": 51319.0,
+      "current_nic": 16214.06,
+      "current_actual_cost": 15431.94192
+    },
+    {
+      "code": "SNOMED:40509811000001107",
+      "name": "Rosuvastatin 20mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAHAH",
+      "snomed_code": "40509811000001107",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 1.0,
+      "current_total_quantity": 28.0,
+      "current_nic": 12.72,
+      "current_actual_cost": 12.09724
+    },
+    {
+      "code": "SNOMED:40510111000001108",
+      "name": "Rosuvastatin 10mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAGAG",
+      "snomed_code": "40510111000001108",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 2.0,
+      "current_total_quantity": 84.0,
+      "current_nic": 28.619999999999997,
+      "current_actual_cost": 27.21569
+    },
+    {
+      "code": "SNOMED:40510411000001103",
+      "name": "Rosuvastatin 5mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAFAF",
+      "snomed_code": "40510411000001103",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 2.0,
+      "current_total_quantity": 56.0,
+      "current_nic": 17.04,
+      "current_actual_cost": 16.21392
+    },
+    {
+      "code": "SNOMED:40575611000001101",
+      "name": "Rosuvastatin 40mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAIAI",
+      "snomed_code": "40575611000001101",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 1.0,
+      "current_total_quantity": 28.0,
+      "current_nic": 15.12,
+      "current_actual_cost": 14.3774
+    },
+    {
+      "code": "SNOMED:40576011000001104",
+      "name": "Rosuvastatin 10mg capsules",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAGAG",
+      "snomed_code": "40576011000001104",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 1.0,
+      "current_total_quantity": 56.0,
+      "current_nic": 19.08,
+      "current_actual_cost": 18.13966
+    },
+    {
+      "code": "SNOMED:40917211000001108",
+      "name": "Rosuvastatin 15mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAJAJ",
+      "snomed_code": "40917211000001108",
+      "base_items": 646.0,
+      "base_total_quantity": 21457.0,
+      "base_nic": 2665.36,
+      "base_actual_cost": 2560.063,
+      "current_items": 863.0,
+      "current_total_quantity": 28031.0,
+      "current_nic": 4526.37,
+      "current_actual_cost": 4319.46757
+    },
+    {
+      "code": "SNOMED:40917311000001100",
+      "name": "Rosuvastatin 30mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAKAK",
+      "snomed_code": "40917311000001100",
+      "base_items": 260.0,
+      "base_total_quantity": 9457.0,
+      "base_nic": 1509.85,
+      "base_actual_cost": 1441.90218,
+      "current_items": 305.0,
+      "current_total_quantity": 12824.0,
+      "current_nic": 2500.2599999999998,
+      "current_actual_cost": 2379.4135699999997
+    },
+    {
+      "code": "SNOMED:41513911000001106",
+      "name": "Rosuvastatin 15mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAJAJ",
+      "snomed_code": "41513911000001106",
+      "base_items": 1.0,
+      "base_total_quantity": 28.0,
+      "base_nic": 6.72,
+      "base_actual_cost": 6.39622,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:4171011000001104",
+      "name": "Crestor 10mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AABBAAAA",
+      "snomed_code": "4171011000001104",
+      "base_items": 675.0,
+      "base_total_quantity": 26616.0,
+      "base_nic": 17138.97,
+      "base_actual_cost": 16296.90653,
+      "current_items": 937.0,
+      "current_total_quantity": 31379.0,
+      "current_nic": 20206.36,
+      "current_actual_cost": 19231.358650000002
+    },
+    {
+      "code": "SNOMED:4171311000001101",
+      "name": "Crestor 20mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AABBABAB",
+      "snomed_code": "4171311000001101",
+      "base_items": 400.0,
+      "base_total_quantity": 13811.0,
+      "base_nic": 12834.689999999999,
+      "base_actual_cost": 12204.5869,
+      "current_items": 454.0,
+      "current_total_quantity": 15932.0,
+      "current_nic": 14805.66,
+      "current_actual_cost": 14078.85002
+    },
+    {
+      "code": "SNOMED:4172111000001108",
+      "name": "Crestor 40mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AABBACAC",
+      "snomed_code": "4172111000001108",
+      "base_items": 93.0,
+      "base_total_quantity": 4704.0,
+      "base_nic": 4987.92,
+      "base_actual_cost": 4739.736,
+      "current_items": 125.0,
+      "current_total_quantity": 5516.0,
+      "current_nic": 5848.93,
+      "current_actual_cost": 5558.92302
+    },
+    {
+      "code": "SNOMED:42297211000001100",
+      "name": "Rosuvastatin 10mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAAAA",
+      "snomed_code": "42297211000001100",
+      "base_items": 112581.0,
+      "base_total_quantity": 3865318.0,
+      "base_nic": 126375.24,
+      "base_actual_cost": 103796.25138999999,
+      "current_items": 130979.0,
+      "current_total_quantity": 4490991.0,
+      "current_nic": 293385.92,
+      "current_actual_cost": 278832.98046
+    },
+    {
+      "code": "SNOMED:42297311000001108",
+      "name": "Rosuvastatin 20mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAABAB",
+      "snomed_code": "42297311000001108",
+      "base_items": 59921.0,
+      "base_total_quantity": 1927972.0,
+      "base_nic": 82610.83,
+      "base_actual_cost": 67804.36138,
+      "current_items": 71942.0,
+      "current_total_quantity": 2281673.0,
+      "current_nic": 121301.72,
+      "current_actual_cost": 114508.14906
+    },
+    {
+      "code": "SNOMED:42297411000001101",
+      "name": "Rosuvastatin 40mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAACAC",
+      "snomed_code": "42297411000001101",
+      "base_items": 18825.0,
+      "base_total_quantity": 589756.0,
+      "base_nic": 32111.13,
+      "base_actual_cost": 26241.06318,
+      "current_items": 21580.0,
+      "current_total_quantity": 661881.0,
+      "current_nic": 34664.6,
+      "current_actual_cost": 31984.37886
+    },
+    {
+      "code": "SNOMED:42297711000001107",
+      "name": "Simvastatin 80mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAAHAH",
+      "snomed_code": "42297711000001107",
+      "base_items": 9417.0,
+      "base_total_quantity": 298144.0,
+      "base_nic": 18818.16,
+      "base_actual_cost": 15338.97401,
+      "current_items": 8584.0,
+      "current_total_quantity": 265378.0,
+      "current_nic": 12817.04,
+      "current_actual_cost": 10528.85033
+    },
+    {
+      "code": "SNOMED:42379811000001108",
+      "name": "Pravastatin 10mg tablets",
+      "chemical": "Pravastatin",
+      "bnf_code": "0212000X0AAAAAA",
+      "snomed_code": "42379811000001108",
+      "base_items": 31301.0,
+      "base_total_quantity": 1073006.0,
+      "base_nic": 52195.64,
+      "base_actual_cost": 42531.55796,
+      "current_items": 30488.0,
+      "current_total_quantity": 1037764.0,
+      "current_nic": 38348.1,
+      "current_actual_cost": 31448.63415
+    },
+    {
+      "code": "SNOMED:42379911000001103",
+      "name": "Pravastatin 20mg tablets",
+      "chemical": "Pravastatin",
+      "bnf_code": "0212000X0AAABAB",
+      "snomed_code": "42379911000001103",
+      "base_items": 41438.0,
+      "base_total_quantity": 1438026.0,
+      "base_nic": 73668.05,
+      "base_actual_cost": 59929.86235,
+      "current_items": 39072.0,
+      "current_total_quantity": 1347733.0,
+      "current_nic": 52631.32,
+      "current_actual_cost": 43046.91078
+    },
+    {
+      "code": "SNOMED:42380011000001102",
+      "name": "Pravastatin 40mg tablets",
+      "chemical": "Pravastatin",
+      "bnf_code": "0212000X0AAADAD",
+      "snomed_code": "42380011000001102",
+      "base_items": 53224.0,
+      "base_total_quantity": 1763910.0,
+      "base_nic": 107131.3,
+      "base_actual_cost": 87185.11734,
+      "current_items": 50233.0,
+      "current_total_quantity": 1654849.0,
+      "current_nic": 78623.1,
+      "current_actual_cost": 64307.46082
+    },
+    {
+      "code": "SNOMED:42381811000001100",
+      "name": "Rosuvastatin 5mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAADAD",
+      "snomed_code": "42381811000001100",
+      "base_items": 139369.0,
+      "base_total_quantity": 4745847.0,
+      "base_nic": 130400.36,
+      "base_actual_cost": 107873.85824,
+      "current_items": 162858.0,
+      "current_total_quantity": 5522949.0,
+      "current_nic": 217475.08,
+      "current_actual_cost": 204980.23034
+    },
+    {
+      "code": "SNOMED:42381911000001105",
+      "name": "Simvastatin 10mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAAAAA",
+      "snomed_code": "42381911000001105",
+      "base_items": 36030.0,
+      "base_total_quantity": 1237010.0,
+      "base_nic": 27937.39,
+      "base_actual_cost": 23255.508560000002,
+      "current_items": 32404.0,
+      "current_total_quantity": 1112197.0,
+      "current_nic": 23807.88,
+      "current_actual_cost": 19885.77529
+    },
+    {
+      "code": "SNOMED:42382111000001102",
+      "name": "Simvastatin 20mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAABAB",
+      "snomed_code": "42382111000001102",
+      "base_items": 242752.0,
+      "base_total_quantity": 8121811.0,
+      "base_nic": 278227.86,
+      "base_actual_cost": 229459.38464,
+      "current_items": 217145.0,
+      "current_total_quantity": 7215323.0,
+      "current_nic": 180146.02,
+      "current_actual_cost": 150397.33285
+    },
+    {
+      "code": "SNOMED:42382311000001100",
+      "name": "Simvastatin 40mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAADAD",
+      "snomed_code": "42382311000001100",
+      "base_items": 328330.0,
+      "base_total_quantity": 10958617.0,
+      "base_nic": 337928.76,
+      "base_actual_cost": 279993.71464,
+      "current_items": 282899.0,
+      "current_total_quantity": 9347849.0,
+      "current_nic": 297106.27,
+      "current_actual_cost": 263840.94674
+    },
+    {
+      "code": "SNOMED:42616311000001108",
+      "name": "Atorvastatin 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAABAB",
+      "snomed_code": "42616311000001108",
+      "base_items": 5.0,
+      "base_total_quantity": 280.0,
+      "base_nic": 9.06,
+      "base_actual_cost": 8.66901,
+      "current_items": 6.0,
+      "current_total_quantity": 336.0,
+      "current_nic": 7.5,
+      "current_actual_cost": 7.2005300000000005
+    },
+    {
+      "code": "SNOMED:42849311000001102",
+      "name": "Atorvastatin 20mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0AAABAB",
+      "snomed_code": "42849311000001102",
+      "base_items": 1.0,
+      "base_total_quantity": 84.0,
+      "base_nic": 4.92,
+      "base_actual_cost": 4.68633,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:4380911000001108",
+      "name": "Simvastatin 20mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAABAB",
+      "snomed_code": "4380911000001108",
+      "base_items": 36.0,
+      "base_total_quantity": 1008.0,
+      "base_nic": 42.839999999999996,
+      "base_actual_cost": 41.145019999999995,
+      "current_items": 33.0,
+      "current_total_quantity": 924.0,
+      "current_nic": 39.269999999999996,
+      "current_actual_cost": 37.72181
+    },
+    {
+      "code": "SNOMED:4381111000001104",
+      "name": "Simvastatin 40mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAADAD",
+      "snomed_code": "4381111000001104",
+      "base_items": 8.0,
+      "base_total_quantity": 504.0,
+      "base_nic": 18.810000000000002,
+      "base_actual_cost": 17.96895,
+      "current_items": 3.0,
+      "current_total_quantity": 252.0,
+      "current_nic": 9.72,
+      "current_actual_cost": 9.27248
+    },
+    {
+      "code": "SNOMED:45020311000001106",
+      "name": "Enebium 5mg orodispersible tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AABCAAAM",
+      "snomed_code": "45020311000001106",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 1.0,
+      "current_total_quantity": 28.0,
+      "current_nic": 16.64,
+      "current_actual_cost": 15.82279
+    },
+    {
+      "code": "SNOMED:45194611000001105",
+      "name": "Rosuvastatin 10mg orodispersible tablets sugar free",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAANAN",
+      "snomed_code": "45194611000001105",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 7.0,
+      "current_total_quantity": 364.0,
+      "current_nic": 257.14,
+      "current_actual_cost": 244.41617
+    },
+    {
+      "code": "SNOMED:45194711000001101",
+      "name": "Rosuvastatin 5mg orodispersible tablets sugar free",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AAAAAMAM",
+      "snomed_code": "45194711000001101",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 19.0,
+      "current_total_quantity": 604.0,
+      "current_nic": 358.94,
+      "current_actual_cost": 341.49676999999997
+    },
+    {
+      "code": "SNOMED:4578811000001107",
+      "name": "Simvastatin 20mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAABAB",
+      "snomed_code": "4578811000001107",
+      "base_items": 17.0,
+      "base_total_quantity": 952.0,
+      "base_nic": 34.28,
+      "base_actual_cost": 32.77731,
+      "current_items": 12.0,
+      "current_total_quantity": 658.0,
+      "current_nic": 16.43,
+      "current_actual_cost": 15.85994
+    },
+    {
+      "code": "SNOMED:4579211000001101",
+      "name": "Simvastatin 80mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAAHAH",
+      "snomed_code": "4579211000001101",
+      "base_items": 8.0,
+      "base_total_quantity": 224.0,
+      "base_nic": 19.85,
+      "base_actual_cost": 18.95666,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:4580111000001107",
+      "name": "Simvastatin 20mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAABAB",
+      "snomed_code": "4580111000001107",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 1.0,
+      "current_total_quantity": 56.0,
+      "current_nic": 2.84,
+      "current_actual_cost": 2.71059
+    },
+    {
+      "code": "SNOMED:484211000001108",
+      "name": "Lipitor 40mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0BBACAC",
+      "snomed_code": "484211000001108",
+      "base_items": 1107.0,
+      "base_total_quantity": 44843.0,
+      "base_nic": 39461.840000000004,
+      "base_actual_cost": 37509.87953,
+      "current_items": 1159.0,
+      "current_total_quantity": 45850.0,
+      "current_nic": 40348.0,
+      "current_actual_cost": 38363.94605
+    },
+    {
+      "code": "SNOMED:643911000001108",
+      "name": "Lipitor 10mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0BBAAAA",
+      "snomed_code": "643911000001108",
+      "base_items": 1106.0,
+      "base_total_quantity": 47967.0,
+      "base_nic": 22270.38,
+      "base_actual_cost": 21177.66031,
+      "current_items": 880.0,
+      "current_total_quantity": 39646.0,
+      "current_nic": 18407.07,
+      "current_actual_cost": 17503.778
+    },
+    {
+      "code": "SNOMED:756111000001109",
+      "name": "Lipitor 80mg tablets",
+      "chemical": "Atorvastatin",
+      "bnf_code": "0212000B0BBADAD",
+      "snomed_code": "756111000001109",
+      "base_items": 402.0,
+      "base_total_quantity": 15897.0,
+      "base_nic": 16016.23,
+      "base_actual_cost": 15220.69533,
+      "current_items": 476.0,
+      "current_total_quantity": 15568.0,
+      "current_nic": 15684.51,
+      "current_actual_cost": 14918.87903
+    },
+    {
+      "code": "SNOMED:776811000001104",
+      "name": "Zocor 20mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0BBABAB",
+      "snomed_code": "776811000001104",
+      "base_items": 15.0,
+      "base_total_quantity": 560.0,
+      "base_nic": 593.8000000000001,
+      "base_actual_cost": 564.29964,
+      "current_items": 13.0,
+      "current_total_quantity": 560.0,
+      "current_nic": 593.8000000000001,
+      "current_actual_cost": 564.35499
+    },
+    {
+      "code": "SNOMED:7943211000001101",
+      "name": "Pravastatin 10mg tablets",
+      "chemical": "Pravastatin",
+      "bnf_code": "0212000X0AAAAAA",
+      "snomed_code": "7943211000001101",
+      "base_items": 8.0,
+      "base_total_quantity": 476.0,
+      "base_nic": 28.71,
+      "base_actual_cost": 27.37394,
+      "current_items": 6.0,
+      "current_total_quantity": 336.0,
+      "current_nic": 19.200000000000003,
+      "current_actual_cost": 18.31722
+    },
+    {
+      "code": "SNOMED:7943411000001102",
+      "name": "Pravastatin 20mg tablets",
+      "chemical": "Pravastatin",
+      "bnf_code": "0212000X0AAABAB",
+      "snomed_code": "7943411000001102",
+      "base_items": 19.0,
+      "base_total_quantity": 700.0,
+      "base_nic": 35.55,
+      "base_actual_cost": 34.00842,
+      "current_items": 20.0,
+      "current_total_quantity": 760.0,
+      "current_nic": 36.1,
+      "current_actual_cost": 34.54825
+    },
+    {
+      "code": "SNOMED:7976411000001108",
+      "name": "Pravastatin 10mg tablets",
+      "chemical": "Pravastatin",
+      "bnf_code": "0212000X0AAAAAA",
+      "snomed_code": "7976411000001108",
+      "base_items": 7.0,
+      "base_total_quantity": 392.0,
+      "base_nic": 22.7,
+      "base_actual_cost": 21.65206,
+      "current_items": 5.0,
+      "current_total_quantity": 280.0,
+      "current_nic": 10.780000000000001,
+      "current_actual_cost": 10.30453
+    },
+    {
+      "code": "SNOMED:859611000001107",
+      "name": "Zocor 40mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0BBACAD",
+      "snomed_code": "859611000001107",
+      "base_items": 6.0,
+      "base_total_quantity": 336.0,
+      "base_nic": 356.28000000000003,
+      "base_actual_cost": 338.54235,
+      "current_items": 7.0,
+      "current_total_quantity": 392.0,
+      "current_nic": 415.66,
+      "current_actual_cost": 395.02138
+    },
+    {
+      "code": "SNOMED:9747511000001107",
+      "name": "Crestor 5mg tablets",
+      "chemical": "Rosuvastatin",
+      "bnf_code": "0212000AABBADAD",
+      "snomed_code": "9747511000001107",
+      "base_items": 606.0,
+      "base_total_quantity": 24476.0,
+      "base_nic": 15761.050000000001,
+      "base_actual_cost": 14988.70611,
+      "current_items": 739.0,
+      "current_total_quantity": 29082.0,
+      "current_nic": 18727.02,
+      "current_actual_cost": 17810.17721
+    },
+    {
+      "code": "SNOMED:9804311000001100",
+      "name": "Simvastatin 40mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAADAD",
+      "snomed_code": "9804311000001100",
+      "base_items": 1.0,
+      "base_total_quantity": 28.0,
+      "base_nic": 0.95,
+      "base_actual_cost": 0.91494,
+      "current_items": 0.0,
+      "current_total_quantity": 0.0,
+      "current_nic": 0.0,
+      "current_actual_cost": 0.0
+    },
+    {
+      "code": "SNOMED:9804811000001109",
+      "name": "Simvastatin 20mg tablets",
+      "chemical": "Simvastatin",
+      "bnf_code": "0212000Y0AAABAB",
+      "snomed_code": "9804811000001109",
+      "base_items": 39.0,
+      "base_total_quantity": 1232.0,
+      "base_nic": 44.72,
+      "base_actual_cost": 42.96791,
+      "current_items": 14.0,
+      "current_total_quantity": 392.0,
+      "current_nic": 10.98,
+      "current_actual_cost": 10.60626
+    },
+    {
+      "code": "SNOMED:9806311000001106",
+      "name": "Pravastatin 10mg tablets",
+      "chemical": "Pravastatin",
+      "bnf_code": "0212000X0AAAAAA",
+      "snomed_code": "9806311000001106",
+      "base_items": 0.0,
+      "base_total_quantity": 0.0,
+      "base_nic": 0.0,
+      "base_actual_cost": 0.0,
+      "current_items": 1.0,
+      "current_total_quantity": 84.0,
+      "current_nic": 3.3,
+      "current_actual_cost": 3.14762
+    }
+  ],
+  "bridges": {
+    "nic": {
+      "cost_basis": "nic",
+      "base_cost": 5548622.63,
+      "current_cost": 4993403.34,
+      "delta": -555219.29,
+      "base_cost_complete": true,
+      "current_cost_complete": true,
+      "totals_scope": "complete observed costs",
+      "components": {
+        "volume": 169108.35809915475,
+        "mix": 32763.018371286867,
+        "quantity": -45459.31757767857,
+        "unit_cost": -712346.0188927626,
+        "entered": 797.72,
+        "exited": -83.05,
+        "unallocated": 0.0
+      },
+      "reconciliation_error": 4.819895593755064e-10,
+      "product_contributions": [
+        {
+          "code": "SNOMED:108111000001106",
+          "cohort": "common_valid",
+          "base_cost": 649.08,
+          "current_cost": 360.6,
+          "delta": -288.48,
+          "observed_cost_delta": -288.48,
+          "cost_complete": true,
+          "components": {
+            "volume": 16.711401070474892,
+            "mix": -410.53195315030797,
+            "quantity": 105.34055207983306,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:11410411000001102",
+          "cohort": "exited",
+          "base_cost": 1.66,
+          "current_cost": 0.0,
+          "delta": -1.66,
+          "observed_cost_delta": -1.66,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -1.66,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:19719311000001104",
+          "cohort": "common_valid",
+          "base_cost": 312.8,
+          "current_cost": 230.0,
+          "delta": -82.80000000000001,
+          "observed_cost_delta": -82.80000000000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 8.738768035588572,
+            "mix": -96.42322810336175,
+            "quantity": 4.884460067773172,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:19719611000001109",
+          "cohort": "common_valid",
+          "base_cost": 3518.24,
+          "current_cost": 3139.8399999999997,
+          "delta": -378.4000000000001,
+          "observed_cost_delta": -378.4000000000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 106.83508085625196,
+            "mix": -143.53083469830548,
+            "quantity": -341.70424615794656,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:19722411000001106",
+          "cohort": "common_valid",
+          "base_cost": 5486.88,
+          "current_cost": 8262.98,
+          "delta": 2776.0999999999995,
+          "observed_cost_delta": 2776.0999999999995,
+          "cost_complete": true,
+          "components": {
+            "volume": 219.2325531774715,
+            "mix": 2179.2682943644,
+            "quantity": 377.59915245812834,
+            "unit_cost": -6.063298011819521e-13,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:19722511000001105",
+          "cohort": "common_valid",
+          "base_cost": 66814.0,
+          "current_cost": 72554.23999999999,
+          "delta": 5740.239999999991,
+          "observed_cost_delta": 5740.239999999991,
+          "cost_complete": true,
+          "components": {
+            "volume": 2234.907244160136,
+            "mix": 4807.454054485856,
+            "quantity": -1302.1212986459796,
+            "unit_cost": -7.275957614183426e-12,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20491911000001107",
+          "cohort": "exited",
+          "base_cost": 1.34,
+          "current_cost": 0.0,
+          "delta": -1.34,
+          "observed_cost_delta": -1.34,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -1.34,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20492811000001106",
+          "cohort": "common_valid",
+          "base_cost": 52.25,
+          "current_cost": 37.47,
+          "delta": -14.780000000000001,
+          "observed_cost_delta": -14.780000000000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.4350220946776961,
+            "mix": -9.09028873076919,
+            "quantity": -0.5117217122137939,
+            "unit_cost": -6.6130116516947135,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20494411000001102",
+          "cohort": "common_valid",
+          "base_cost": 145.59,
+          "current_cost": 105.42,
+          "delta": -40.17,
+          "observed_cost_delta": -40.17,
+          "cost_complete": true,
+          "components": {
+            "volume": 4.076824719578728,
+            "mix": -60.215043717916075,
+            "quantity": 1.3195728116406589,
+            "unit_cost": 14.64864618669671,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20494711000001108",
+          "cohort": "common_valid",
+          "base_cost": 58.62,
+          "current_cost": 54.75,
+          "delta": -3.8699999999999974,
+          "observed_cost_delta": -3.8699999999999974,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.8218736860239482,
+            "mix": -8.501999029037414,
+            "quantity": 1.6214358138895506,
+            "unit_cost": 1.1886895291239181,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20495411000001101",
+          "cohort": "common_valid",
+          "base_cost": 37.5,
+          "current_cost": 25.46,
+          "delta": -12.04,
+          "observed_cost_delta": -12.04,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.0071285262509209,
+            "mix": -9.328921804231792,
+            "quantity": -0.19355078942848034,
+            "unit_cost": -3.524655932590649,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20496611000001108",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 0.76,
+          "delta": 0.76,
+          "observed_cost_delta": 0.76,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.76,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20528511000001106",
+          "cohort": "common_valid",
+          "base_cost": 4395.5,
+          "current_cost": 1575.52,
+          "delta": -2819.98,
+          "observed_cost_delta": -2819.98,
+          "cost_complete": true,
+          "components": {
+            "volume": 96.56379353852655,
+            "mix": 175.6252881661118,
+            "quantity": -176.12057094765598,
+            "unit_cost": -2916.0485107569825,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20528611000001105",
+          "cohort": "common_valid",
+          "base_cost": 20268.12,
+          "current_cost": 10303.380000000001,
+          "delta": -9964.739999999998,
+          "observed_cost_delta": -9964.739999999998,
+          "cost_complete": true,
+          "components": {
+            "volume": 502.25224179799335,
+            "mix": 2432.9488602716942,
+            "quantity": -326.26715413178727,
+            "unit_cost": -12573.673947937898,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20982411000001108",
+          "cohort": "common_valid",
+          "base_cost": 98.56,
+          "current_cost": 443.52,
+          "delta": 344.96,
+          "observed_cost_delta": 344.96,
+          "cost_complete": true,
+          "components": {
+            "volume": 8.097737837148623,
+            "mix": 238.8124253742733,
+            "quantity": 98.04983678857808,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:22941511000001103",
+          "cohort": "exited",
+          "base_cost": 1.34,
+          "current_cost": 0.0,
+          "delta": -1.34,
+          "observed_cost_delta": -1.34,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -1.34,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:232011000001102",
+          "cohort": "common_valid",
+          "base_cost": 55901.12,
+          "current_cost": 54034.64,
+          "delta": -1866.4800000000032,
+          "observed_cost_delta": -1866.4800000000032,
+          "cost_complete": true,
+          "components": {
+            "volume": 1766.3296599998066,
+            "mix": -6845.785831524136,
+            "quantity": 3212.9761715243258,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:35027611000001103",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 1.7999999999999998,
+          "delta": 1.7999999999999998,
+          "observed_cost_delta": 1.7999999999999998,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 1.7999999999999998,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:35028211000001101",
+          "cohort": "common_valid",
+          "base_cost": 17.9,
+          "current_cost": 17.87,
+          "delta": -0.029999999999997584,
+          "observed_cost_delta": -0.029999999999997584,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.5745762541888596,
+            "mix": -0.5745711078668866,
+            "quantity": -1.558373344454574,
+            "unit_cost": 1.5283681981326034,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:35028611000001104",
+          "cohort": "common_valid",
+          "base_cost": 12.81,
+          "current_cost": 59.45,
+          "delta": 46.64,
+          "observed_cost_delta": 46.64,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.0611719402737438,
+            "mix": 20.292432123529604,
+            "quantity": 0.0,
+            "unit_cost": 25.28639593619665,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:35034411000001109",
+          "cohort": "exited",
+          "base_cost": 1.27,
+          "current_cost": 0.0,
+          "delta": -1.27,
+          "observed_cost_delta": -1.27,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -1.27,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:36566411000001105",
+          "cohort": "common_valid",
+          "base_cost": 7990.63,
+          "current_cost": 4876.799999999999,
+          "delta": -3113.830000000001,
+          "observed_cost_delta": -3113.830000000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 205.64883910526473,
+            "mix": -2588.427815040662,
+            "quantity": -731.0498795066023,
+            "unit_cost": -0.0011445580001539686,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:36566711000001104",
+          "cohort": "common_valid",
+          "base_cost": 1.54,
+          "current_cost": 6.16,
+          "delta": 4.62,
+          "observed_cost_delta": 4.62,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.11702917010128881,
+            "mix": 3.481618363351023,
+            "quantity": 0.0,
+            "unit_cost": 1.021352466547688,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:36954411000001103",
+          "cohort": "exited",
+          "base_cost": 45.0,
+          "current_cost": 0.0,
+          "delta": -45.0,
+          "observed_cost_delta": -45.0,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -45.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39480011000001100",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 25.56,
+          "delta": 25.56,
+          "observed_cost_delta": 25.56,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 25.56,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39693011000001106",
+          "cohort": "common_valid",
+          "base_cost": 6512.92,
+          "current_cost": 7071.79,
+          "delta": 558.8699999999999,
+          "observed_cost_delta": 558.8699999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 217.8253700787102,
+            "mix": -47.876163455258315,
+            "quantity": 427.8916201621051,
+            "unit_cost": -38.97082678555527,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39693111000001107",
+          "cohort": "common_valid",
+          "base_cost": 7349.8,
+          "current_cost": 8232.26,
+          "delta": 882.46,
+          "observed_cost_delta": 882.46,
+          "cost_complete": true,
+          "components": {
+            "volume": 252.86329560202748,
+            "mix": -2140.0091313260104,
+            "quantity": 606.4673540251309,
+            "unit_cost": 2163.138481698853,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39695411000001103",
+          "cohort": "common_valid",
+          "base_cost": 288860.7,
+          "current_cost": 211827.40000000002,
+          "delta": -77033.29999999999,
+          "observed_cost_delta": -77033.29999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 8021.1096718159215,
+            "mix": -21096.686445395873,
+            "quantity": -1799.7466236981393,
+            "unit_cost": -62157.976602721814,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39733011000001106",
+          "cohort": "common_valid",
+          "base_cost": 1795121.52,
+          "current_cost": 1529036.56,
+          "delta": -266084.95999999996,
+          "observed_cost_delta": -266084.95999999996,
+          "cost_complete": true,
+          "components": {
+            "volume": 53420.59066222121,
+            "mix": 26199.94814000203,
+            "quantity": -6323.338698993534,
+            "unit_cost": -339382.16010322963,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39733111000001107",
+          "cohort": "common_valid",
+          "base_cost": 921861.66,
+          "current_cost": 778499.4299999999,
+          "delta": -143362.2300000001,
+          "observed_cost_delta": -143362.2300000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 27320.937108125177,
+            "mix": 11271.783515908028,
+            "quantity": -7254.494786637496,
+            "unit_cost": -174700.4558373957,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39733211000001101",
+          "cohort": "common_valid",
+          "base_cost": 927206.88,
+          "current_cost": 767742.66,
+          "delta": -159464.21999999997,
+          "observed_cost_delta": -159464.21999999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 27288.385618010874,
+            "mix": 51247.699063778105,
+            "quantity": -15406.277703558977,
+            "unit_cost": -222594.02697822975,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39824711000001105",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 38.16,
+          "delta": 38.16,
+          "observed_cost_delta": 38.16,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 38.16,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39832311000001101",
+          "cohort": "common_valid",
+          "base_cost": 11013.92,
+          "current_cost": 13383.529999999999,
+          "delta": 2369.6099999999988,
+          "observed_cost_delta": 2369.6099999999988,
+          "cost_complete": true,
+          "components": {
+            "volume": 390.48526465263893,
+            "mix": 1456.9704784608864,
+            "quantity": 589.7562060218523,
+            "unit_cost": -67.60194913537862,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39832411000001108",
+          "cohort": "common_valid",
+          "base_cost": 7205.83,
+          "current_cost": 8838.12,
+          "delta": 1632.2900000000009,
+          "observed_cost_delta": 1632.2900000000009,
+          "cost_complete": true,
+          "components": {
+            "volume": 257.1320598093045,
+            "mix": 1514.807769679599,
+            "quantity": -239.235205326695,
+            "unit_cost": 99.58537583779253,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39832511000001107",
+          "cohort": "common_valid",
+          "base_cost": 2437.38,
+          "current_cost": 3151.04,
+          "delta": 713.6599999999999,
+          "observed_cost_delta": 713.6599999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 89.87424941707081,
+            "mix": 874.945836181589,
+            "quantity": -210.480699224103,
+            "unit_cost": -40.67938637455745,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39832611000001106",
+          "cohort": "common_valid",
+          "base_cost": 13970.07,
+          "current_cost": 16214.06,
+          "delta": 2243.99,
+          "observed_cost_delta": 2243.99,
+          "cost_complete": true,
+          "components": {
+            "volume": 483.8915241652788,
+            "mix": 2066.133879040222,
+            "quantity": -272.3605373984107,
+            "unit_cost": -33.674865807090406,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40509811000001107",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 12.72,
+          "delta": 12.72,
+          "observed_cost_delta": 12.72,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 12.72,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40510111000001108",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 28.619999999999997,
+          "delta": 28.619999999999997,
+          "observed_cost_delta": 28.619999999999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 28.619999999999997,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40510411000001103",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 17.04,
+          "delta": 17.04,
+          "observed_cost_delta": 17.04,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 17.04,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40575611000001101",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 15.12,
+          "delta": 15.12,
+          "observed_cost_delta": 15.12,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 15.12,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40576011000001104",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 19.08,
+          "delta": 19.08,
+          "observed_cost_delta": 19.08,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 19.08,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40917211000001108",
+          "cohort": "common_valid",
+          "base_cost": 2665.36,
+          "current_cost": 4526.37,
+          "delta": 1861.0099999999998,
+          "observed_cost_delta": 1861.0099999999998,
+          "cost_complete": true,
+          "components": {
+            "volume": 113.85549444250262,
+            "mix": 905.0269525046541,
+            "quantity": -79.52744574531839,
+            "unit_cost": 921.6549987981615,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40917311000001100",
+          "cohort": "common_valid",
+          "base_cost": 1509.85,
+          "current_cost": 2500.2599999999998,
+          "delta": 990.4099999999999,
+          "observed_cost_delta": 990.4099999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 63.31824192221732,
+            "mix": 250.74424194546782,
+            "quantity": 284.71130257369674,
+            "unit_cost": 391.63621355861795,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:41513911000001106",
+          "cohort": "exited",
+          "base_cost": 6.72,
+          "current_cost": 0.0,
+          "delta": -6.72,
+          "observed_cost_delta": -6.72,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -6.72,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4171011000001104",
+          "cohort": "common_valid",
+          "base_cost": 17138.97,
+          "current_cost": 20206.36,
+          "delta": 3067.3899999999994,
+          "observed_cost_delta": 3067.3899999999994,
+          "cost_complete": true,
+          "components": {
+            "volume": 603.1790565678087,
+            "mix": 5543.230343746992,
+            "quantity": -3079.325020560722,
+            "unit_cost": 0.3056202459210908,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4171311000001101",
+          "cohort": "common_valid",
+          "base_cost": 12834.689999999999,
+          "current_cost": 14805.66,
+          "delta": 1970.9700000000012,
+          "observed_cost_delta": 1970.9700000000012,
+          "cost_complete": true,
+          "components": {
+            "volume": 442.81770169447765,
+            "mix": 1304.149844775921,
+            "quantity": 224.0909721544264,
+            "unit_cost": -0.08851862482394306,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4172111000001108",
+          "cohort": "common_valid",
+          "base_cost": 4987.92,
+          "current_cost": 5848.93,
+          "delta": 861.0100000000002,
+          "observed_cost_delta": 861.0100000000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 174.67847196346688,
+            "mix": 1431.0784098211886,
+            "quantity": -744.7468817846571,
+            "unit_cost": 9.094947017729282e-13,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42297211000001100",
+          "cohort": "common_valid",
+          "base_cost": 126375.24,
+          "current_cost": 293385.92,
+          "delta": 167010.68,
+          "observed_cost_delta": 167010.68,
+          "cost_complete": true,
+          "components": {
+            "volume": 6605.687939288462,
+            "mix": 24416.883984602264,
+            "quantity": -275.42673887473575,
+            "unit_cost": 136263.53481498398,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42297311000001108",
+          "cohort": "common_valid",
+          "base_cost": 82610.83,
+          "current_cost": 121301.72,
+          "delta": 38690.89,
+          "observed_cost_delta": 38690.89,
+          "cost_complete": true,
+          "components": {
+            "volume": 3246.8246689989414,
+            "mix": 15199.74442041167,
+            "quantity": -1458.8337870334144,
+            "unit_cost": 21703.154697622802,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42297411000001101",
+          "cohort": "common_valid",
+          "base_cost": 32111.13,
+          "current_cost": 34664.6,
+          "delta": 2553.4699999999975,
+          "observed_cost_delta": 2553.4699999999975,
+          "cost_complete": true,
+          "components": {
+            "volume": 1071.6084893201344,
+            "mix": 3489.0631052492718,
+            "quantity": -708.5370743969482,
+            "unit_cost": -1298.6645201724605,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42297711000001107",
+          "cohort": "common_valid",
+          "base_cost": 18818.16,
+          "current_cost": 12817.04,
+          "delta": -6001.119999999999,
+          "observed_cost_delta": -6001.119999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 505.51000889357766,
+            "mix": -1955.13583266114,
+            "quantity": -374.4367250726029,
+            "unit_cost": -4177.05745115983,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42379811000001108",
+          "cohort": "common_valid",
+          "base_cost": 52195.64,
+          "current_cost": 38348.1,
+          "delta": -13847.54,
+          "observed_cost_delta": -13847.54,
+          "cost_complete": true,
+          "components": {
+            "volume": 1451.7489772781173,
+            "mix": -2636.5672966842667,
+            "quantity": -320.0153296113173,
+            "unit_cost": -12342.706350982533,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42379911000001103",
+          "cohort": "common_valid",
+          "base_cost": 73668.05,
+          "current_cost": 52631.32,
+          "delta": -21036.730000000003,
+          "observed_cost_delta": -21036.730000000003,
+          "cost_complete": true,
+          "components": {
+            "volume": 2022.677216916122,
+            "mix": -5709.913136700106,
+            "quantity": -381.3713334145905,
+            "unit_cost": -16968.122746801444,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42380011000001102",
+          "cohort": "common_valid",
+          "base_cost": 107131.3,
+          "current_cost": 78623.1,
+          "delta": -28508.199999999997,
+          "observed_cost_delta": -28508.199999999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 2975.5624090966508,
+            "mix": -8314.034270086533,
+            "quantity": -554.6665669250737,
+            "unit_cost": -22615.061572085044,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42381811000001100",
+          "cohort": "common_valid",
+          "base_cost": 130400.36,
+          "current_cost": 217475.08,
+          "delta": 87074.71999999999,
+          "observed_cost_delta": 87074.71999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 5520.102444856161,
+            "mix": 21198.18432048704,
+            "quantity": -708.5449739978407,
+            "unit_cost": 61064.978208654626,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42381911000001105",
+          "cohort": "common_valid",
+          "base_cost": 27937.39,
+          "current_cost": 23807.88,
+          "delta": -4129.509999999998,
+          "observed_cost_delta": -4129.509999999998,
+          "cost_complete": true,
+          "components": {
+            "volume": 830.1896062405252,
+            "mix": -3566.989731549775,
+            "quantity": -7.495889896858898,
+            "unit_cost": -1385.2139847938927,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42382111000001102",
+          "cohort": "common_valid",
+          "base_cost": 278227.86,
+          "current_cost": 180146.02,
+          "delta": -98081.84,
+          "observed_cost_delta": -98081.84,
+          "cost_complete": true,
+          "components": {
+            "volume": 7320.543441231891,
+            "mix": -32552.16973175146,
+            "quantity": -1565.7543793965742,
+            "unit_cost": -71284.45933008388,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42382311000001100",
+          "cohort": "common_valid",
+          "base_cost": 337928.76,
+          "current_cost": 297106.27,
+          "delta": -40822.48999999999,
+          "observed_cost_delta": -40822.48999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 10205.175110620577,
+            "mix": -57449.63485931815,
+            "quantity": -3195.7331354438843,
+            "unit_cost": 9617.702884141516,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42616311000001108",
+          "cohort": "common_valid",
+          "base_cost": 9.06,
+          "current_cost": 7.5,
+          "delta": -1.5600000000000005,
+          "observed_cost_delta": -1.5600000000000005,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.26855096759629554,
+            "mix": 1.2599738603977515,
+            "quantity": 0.0,
+            "unit_cost": -3.0885248279940494,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42849311000001102",
+          "cohort": "exited",
+          "base_cost": 4.92,
+          "current_cost": 0.0,
+          "delta": -4.92,
+          "observed_cost_delta": -4.92,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -4.92,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4380911000001108",
+          "cohort": "common_valid",
+          "base_cost": 42.839999999999996,
+          "current_cost": 39.269999999999996,
+          "delta": -3.5700000000000003,
+          "observed_cost_delta": -3.5700000000000003,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.3182207649179887,
+            "mix": -4.888220764917989,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4381111000001104",
+          "cohort": "common_valid",
+          "base_cost": 18.810000000000002,
+          "current_cost": 9.72,
+          "delta": -9.090000000000002,
+          "observed_cost_delta": -9.090000000000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.4838744837843208,
+            "mix": -14.464726912321419,
+            "quantity": 4.393934139511111,
+            "unit_cost": 0.4969182890259869,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:45020311000001106",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 16.64,
+          "delta": 16.64,
+          "observed_cost_delta": 16.64,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 16.64,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:45194611000001105",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 257.14,
+          "delta": 257.14,
+          "observed_cost_delta": 257.14,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 257.14,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:45194711000001101",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 358.94,
+          "delta": 358.94,
+          "observed_cost_delta": 358.94,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 358.94,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4578811000001107",
+          "cohort": "common_valid",
+          "base_cost": 34.28,
+          "current_cost": 16.43,
+          "delta": -17.85,
+          "observed_cost_delta": -17.85,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.7982212066057769,
+            "mix": -9.23266410400706,
+            "quantity": -0.5221779841069737,
+            "unit_cost": -8.893379118491746,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4579211000001101",
+          "cohort": "exited",
+          "base_cost": 19.85,
+          "current_cost": 0.0,
+          "delta": -19.85,
+          "observed_cost_delta": -19.85,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -19.85,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4580111000001107",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 2.84,
+          "delta": 2.84,
+          "observed_cost_delta": 2.84,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 2.84,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:484211000001108",
+          "cohort": "common_valid",
+          "base_cost": 39461.840000000004,
+          "current_cost": 40348.0,
+          "delta": 886.1599999999962,
+          "observed_cost_delta": 886.1599999999962,
+          "cost_complete": true,
+          "components": {
+            "volume": 1280.2422258740455,
+            "mix": 551.6562456237552,
+            "quantity": -945.7384714977998,
+            "unit_cost": -4.850638409455617e-12,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:643911000001108",
+          "cohort": "common_valid",
+          "base_cost": 22270.38,
+          "current_cost": 18407.07,
+          "delta": -3863.3100000000013,
+          "observed_cost_delta": -3863.3100000000013,
+          "cost_complete": true,
+          "components": {
+            "volume": 654.6652346258091,
+            "mix": -5294.741825569844,
+            "quantity": 776.7563986278046,
+            "unit_cost": 0.010192316228919177,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:756111000001109",
+          "cohort": "common_valid",
+          "base_cost": 16016.23,
+          "current_cost": 15684.51,
+          "delta": -331.71999999999935,
+          "observed_cost_delta": -331.71999999999935,
+          "cost_complete": true,
+          "components": {
+            "volume": 510.87241995553603,
+            "mix": 2180.2229872099465,
+            "quantity": -3022.559111355698,
+            "unit_cost": -0.25629580978238664,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:776811000001104",
+          "cohort": "common_valid",
+          "base_cost": 593.8000000000001,
+          "current_cost": 593.8000000000001,
+          "delta": 0.0,
+          "observed_cost_delta": 0.0,
+          "cost_complete": true,
+          "components": {
+            "volume": 19.13259627180339,
+            "mix": -104.47595036515158,
+            "quantity": 85.3433540933482,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:7943211000001101",
+          "cohort": "common_valid",
+          "base_cost": 28.71,
+          "current_cost": 19.200000000000003,
+          "delta": -9.509999999999998,
+          "observed_cost_delta": -9.509999999999998,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.7660326265500924,
+            "mix": -7.54645698500154,
+            "quantity": -1.4431560728067654,
+            "unit_cost": -1.2864195687417856,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:7943411000001102",
+          "cohort": "common_valid",
+          "base_cost": 35.55,
+          "current_cost": 36.1,
+          "delta": 0.5500000000000043,
+          "observed_cost_delta": 0.5500000000000043,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.1498782383078427,
+            "mix": 0.6886498854482491,
+            "quantity": 1.109162989686468,
+            "unit_cost": -2.3976911134425554,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:7976411000001108",
+          "cohort": "common_valid",
+          "base_cost": 22.7,
+          "current_cost": 10.780000000000001,
+          "delta": -11.919999999999998,
+          "observed_cost_delta": -11.919999999999998,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.5274484393715563,
+            "mix": -5.913562518697769,
+            "quantity": 0.0,
+            "unit_cost": -6.533885920673785,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:859611000001107",
+          "cohort": "common_valid",
+          "base_cost": 356.28000000000003,
+          "current_cost": 415.66,
+          "delta": 59.379999999999995,
+          "observed_cost_delta": 59.379999999999995,
+          "cost_complete": true,
+          "components": {
+            "volume": 12.3690613193925,
+            "mix": 47.01093868060755,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:9747511000001107",
+          "cohort": "common_valid",
+          "base_cost": 15761.050000000001,
+          "current_cost": 18727.02,
+          "delta": 2965.9699999999993,
+          "observed_cost_delta": 2965.9699999999993,
+          "cost_complete": true,
+          "components": {
+            "volume": 552.931343990042,
+            "mix": 2861.4035669546174,
+            "quantity": -448.3530764977515,
+            "unit_cost": -0.011834446908475607,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:9804311000001100",
+          "cohort": "exited",
+          "base_cost": 0.95,
+          "current_cost": 0.0,
+          "delta": -0.95,
+          "observed_cost_delta": -0.95,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -0.95,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:9804811000001109",
+          "cohort": "common_valid",
+          "base_cost": 44.72,
+          "current_cost": 10.98,
+          "delta": -33.739999999999995,
+          "observed_cost_delta": -33.739999999999995,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.8479411913797675,
+            "mix": -24.81077761694424,
+            "quantity": -3.136738374174985,
+            "unit_cost": -6.64042520026054,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:9806311000001106",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 3.3,
+          "delta": 3.3,
+          "observed_cost_delta": 3.3,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 3.3,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        }
+      ],
+      "cohort_notes": {
+        "counts": {
+          "common_valid": 57,
+          "entered": 14,
+          "exited": 9,
+          "unallocated": 0
+        },
+        "unknown_costs": [],
+        "common_codes": [
+          "SNOMED:108111000001106",
+          "SNOMED:19719311000001104",
+          "SNOMED:19719611000001109",
+          "SNOMED:19722411000001106",
+          "SNOMED:19722511000001105",
+          "SNOMED:20492811000001106",
+          "SNOMED:20494411000001102",
+          "SNOMED:20494711000001108",
+          "SNOMED:20495411000001101",
+          "SNOMED:20528511000001106",
+          "SNOMED:20528611000001105",
+          "SNOMED:20982411000001108",
+          "SNOMED:232011000001102",
+          "SNOMED:35028211000001101",
+          "SNOMED:35028611000001104",
+          "SNOMED:36566411000001105",
+          "SNOMED:36566711000001104",
+          "SNOMED:39693011000001106",
+          "SNOMED:39693111000001107",
+          "SNOMED:39695411000001103",
+          "SNOMED:39733011000001106",
+          "SNOMED:39733111000001107",
+          "SNOMED:39733211000001101",
+          "SNOMED:39832311000001101",
+          "SNOMED:39832411000001108",
+          "SNOMED:39832511000001107",
+          "SNOMED:39832611000001106",
+          "SNOMED:40917211000001108",
+          "SNOMED:40917311000001100",
+          "SNOMED:4171011000001104",
+          "SNOMED:4171311000001101",
+          "SNOMED:4172111000001108",
+          "SNOMED:42297211000001100",
+          "SNOMED:42297311000001108",
+          "SNOMED:42297411000001101",
+          "SNOMED:42297711000001107",
+          "SNOMED:42379811000001108",
+          "SNOMED:42379911000001103",
+          "SNOMED:42380011000001102",
+          "SNOMED:42381811000001100",
+          "SNOMED:42381911000001105",
+          "SNOMED:42382111000001102",
+          "SNOMED:42382311000001100",
+          "SNOMED:42616311000001108",
+          "SNOMED:4380911000001108",
+          "SNOMED:4381111000001104",
+          "SNOMED:4578811000001107",
+          "SNOMED:484211000001108",
+          "SNOMED:643911000001108",
+          "SNOMED:756111000001109",
+          "SNOMED:776811000001104",
+          "SNOMED:7943211000001101",
+          "SNOMED:7943411000001102",
+          "SNOMED:7976411000001108",
+          "SNOMED:859611000001107",
+          "SNOMED:9747511000001107",
+          "SNOMED:9804811000001109"
+        ],
+        "factor_population": "presentations valid in both periods; volume and mix are defined within this common cohort",
+        "entry_exit_meaning": "observed cohort membership, not market entry/exit",
+        "unit_cost_meaning": "basic NIC per presentation unit",
+        "unallocated_meaning": "known cost change for invalid factors/adjustments; partial when a cost is unknown",
+        "interpretation": "accounting attribution, not causal effects or achievable savings"
+      },
+      "method": "mean marginal accounting contributions across all 24 factor orders"
+    },
+    "actual_cost": {
+      "cost_basis": "actual_cost",
+      "base_cost": 4624798.04992,
+      "current_cost": 4296660.859209999,
+      "delta": -328137.1907100007,
+      "base_cost_complete": true,
+      "current_cost_complete": true,
+      "totals_scope": "complete observed costs",
+      "components": {
+        "volume": 143050.14287126466,
+        "mix": 31704.175277135575,
+        "quantity": -38724.02411067699,
+        "unit_cost": -464847.062547723,
+        "entered": 758.6975699999999,
+        "exited": -79.11977,
+        "unallocated": 0.0
+      },
+      "reconciliation_error": 9.32132593334245e-10,
+      "product_contributions": [
+        {
+          "code": "SNOMED:108111000001106",
+          "cohort": "common_valid",
+          "base_cost": 616.90887,
+          "current_cost": 342.74472000000003,
+          "delta": -274.16414999999995,
+          "observed_cost_delta": -274.16414999999995,
+          "cost_complete": true,
+          "components": {
+            "volume": 15.88348130215194,
+            "mix": -390.1946540070321,
+            "quantity": 100.12167891067297,
+            "unit_cost": 0.025343794207268882,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:11410411000001102",
+          "cohort": "exited",
+          "base_cost": 1.58946,
+          "current_cost": 0.0,
+          "delta": -1.58946,
+          "observed_cost_delta": -1.58946,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -1.58946,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:19719311000001104",
+          "cohort": "common_valid",
+          "base_cost": 298.7879,
+          "current_cost": 219.68658,
+          "delta": -79.10131999999999,
+          "observed_cost_delta": -79.10131999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 8.347122059917167,
+            "mix": -92.10168125682891,
+            "quantity": 4.66555262267062,
+            "unit_cost": -0.012313425758864108,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:19719611000001109",
+          "cohort": "common_valid",
+          "base_cost": 3346.20482,
+          "current_cost": 2985.65652,
+          "delta": -360.5482999999999,
+          "observed_cost_delta": -360.5482999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 101.60023865586909,
+            "mix": -136.49774051696912,
+            "quantity": -324.9601881092941,
+            "unit_cost": -0.6906100296057881,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:19722411000001106",
+          "cohort": "common_valid",
+          "base_cost": 5239.80177,
+          "current_cost": 7887.35915,
+          "delta": 2647.55738,
+          "observed_cost_delta": 2647.55738,
+          "cost_complete": true,
+          "components": {
+            "volume": 209.31056306634773,
+            "mix": 2080.6615944138443,
+            "quantity": 360.5101421980626,
+            "unit_cost": -2.9249196782547338,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:19722511000001105",
+          "cohort": "common_valid",
+          "base_cost": 63606.06544,
+          "current_cost": 69056.48185,
+          "delta": 5450.416409999998,
+          "observed_cost_delta": 5450.416409999998,
+          "cost_complete": true,
+          "components": {
+            "volume": 2127.382027748317,
+            "mix": 4576.1621025535,
+            "quantity": -1239.472933248814,
+            "unit_cost": -13.65478705298968,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20491911000001107",
+          "cohort": "exited",
+          "base_cost": 1.28546,
+          "current_cost": 0.0,
+          "delta": -1.28546,
+          "observed_cost_delta": -1.28546,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -1.28546,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20492811000001106",
+          "cohort": "common_valid",
+          "base_cost": 50.89063,
+          "current_cost": 36.65615,
+          "delta": -14.234480000000005,
+          "observed_cost_delta": -14.234480000000005,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.400432191208593,
+            "mix": -8.871937256399494,
+            "quantity": -0.49939499507814844,
+            "unit_cost": -6.263579939730955,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20494411000001102",
+          "cohort": "common_valid",
+          "base_cost": 142.68092000000001,
+          "current_cost": 101.67836,
+          "delta": -41.00256000000002,
+          "observed_cost_delta": -41.00256000000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 3.9643620470100664,
+            "mix": -58.514737264305666,
+            "quantity": 1.283134710423834,
+            "unit_cost": 12.26468050687176,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20494711000001108",
+          "cohort": "common_valid",
+          "base_cost": 56.47101,
+          "current_cost": 52.71505,
+          "delta": -3.7559600000000017,
+          "observed_cost_delta": -3.7559600000000017,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.7546258050670744,
+            "mix": -8.188113026170244,
+            "quantity": 1.5615861302420277,
+            "unit_cost": 1.1159410908611331,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20495411000001101",
+          "cohort": "common_valid",
+          "base_cost": 35.83615,
+          "current_cost": 24.35206,
+          "delta": -11.484090000000002,
+          "observed_cost_delta": -11.484090000000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.9628263466589854,
+            "mix": -8.918773061676726,
+            "quantity": -0.18503727800365954,
+            "unit_cost": -3.3431060069786027,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20496611000001108",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 0.73454,
+          "delta": 0.73454,
+          "observed_cost_delta": 0.73454,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.73454,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20528511000001106",
+          "cohort": "common_valid",
+          "base_cost": 3520.55244,
+          "current_cost": 1264.37845,
+          "delta": -2256.1739900000002,
+          "observed_cost_delta": -2256.1739900000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 77.38134533800054,
+            "mix": 140.73677387637318,
+            "quantity": -141.1357437161487,
+            "unit_cost": -2333.156365498225,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20528611000001105",
+          "cohort": "common_valid",
+          "base_cost": 16270.78742,
+          "current_cost": 8996.40142,
+          "delta": -7274.386,
+          "observed_cost_delta": -7274.386,
+          "cost_complete": true,
+          "components": {
+            "volume": 414.1716616841161,
+            "mix": 2004.7997075876985,
+            "quantity": -269.13626077551066,
+            "unit_cost": -9424.221108496304,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:20982411000001108",
+          "cohort": "common_valid",
+          "base_cost": 93.68564,
+          "current_cost": 421.55975,
+          "delta": 327.87411,
+          "observed_cost_delta": 327.87411,
+          "cost_complete": true,
+          "components": {
+            "volume": 7.696972100711979,
+            "mix": 226.99437808229368,
+            "quantity": 93.19739963261834,
+            "unit_cost": -0.014639815624012916,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:22941511000001103",
+          "cohort": "exited",
+          "base_cost": 1.28544,
+          "current_cost": 0.0,
+          "delta": -1.28544,
+          "observed_cost_delta": -1.28544,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -1.28544,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:232011000001102",
+          "cohort": "common_valid",
+          "base_cost": 53135.20437,
+          "current_cost": 51362.61509,
+          "delta": -1772.5892800000001,
+          "observed_cost_delta": -1772.5892800000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 1678.9588254564067,
+            "mix": -6507.16414273805,
+            "quantity": 3054.0473092984844,
+            "unit_cost": 1.5687279831666576,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:35027611000001103",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 1.73508,
+          "delta": 1.73508,
+          "observed_cost_delta": 1.73508,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 1.73508,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:35028211000001101",
+          "cohort": "common_valid",
+          "base_cost": 17.0795,
+          "current_cost": 17.25341,
+          "delta": 0.17390999999999934,
+          "observed_cost_delta": 0.17390999999999934,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.5515692208495445,
+            "mix": -0.5515990540780206,
+            "quantity": -1.4961483537756664,
+            "unit_cost": 1.6700881870041417,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:35028611000001104",
+          "cohort": "common_valid",
+          "base_cost": 12.31847,
+          "current_cost": 56.78463,
+          "delta": 44.46616,
+          "observed_cost_delta": 44.46616,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.0153665314875067,
+            "mix": 19.421848219499495,
+            "quantity": 0.0,
+            "unit_cost": 24.028945249013002,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:35034411000001109",
+          "cohort": "exited",
+          "base_cost": 1.21889,
+          "current_cost": 0.0,
+          "delta": -1.21889,
+          "observed_cost_delta": -1.21889,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -1.21889,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:36566411000001105",
+          "cohort": "common_valid",
+          "base_cost": 7601.501389999999,
+          "current_cost": 4643.8344,
+          "delta": -2957.6669899999997,
+          "observed_cost_delta": -2957.6669899999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 195.7213050572816,
+            "mix": -2463.5606888475118,
+            "quantity": -695.7671837726451,
+            "unit_cost": 5.939577562875684,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:36566711000001104",
+          "cohort": "common_valid",
+          "base_cost": 1.47546,
+          "current_cost": 5.8900500000000005,
+          "delta": 4.4145900000000005,
+          "observed_cost_delta": 4.4145900000000005,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.1119791538079619,
+            "mix": 3.3318816483271974,
+            "quantity": 0.0,
+            "unit_cost": 0.9707291978648412,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:36954411000001103",
+          "cohort": "exited",
+          "base_cost": 42.786370000000005,
+          "current_cost": 0.0,
+          "delta": -42.786370000000005,
+          "observed_cost_delta": -42.786370000000005,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -42.786370000000005,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39480011000001100",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 24.29838,
+          "delta": 24.29838,
+          "observed_cost_delta": 24.29838,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 24.29838,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39693011000001106",
+          "cohort": "common_valid",
+          "base_cost": 5239.39636,
+          "current_cost": 5682.74286,
+          "delta": 443.34650000000056,
+          "observed_cost_delta": 443.34650000000056,
+          "cost_complete": true,
+          "components": {
+            "volume": 175.13545136053804,
+            "mix": -38.4931446958044,
+            "quantity": 344.0334068121163,
+            "unit_cost": -37.32921347684851,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39693111000001107",
+          "cohort": "common_valid",
+          "base_cost": 5919.4355000000005,
+          "current_cost": 6614.72177,
+          "delta": 695.2862699999996,
+          "observed_cost_delta": 695.2862699999996,
+          "cost_complete": true,
+          "components": {
+            "volume": 203.3909156363684,
+            "mix": -1721.2199666636561,
+            "quantity": 487.81699037798916,
+            "unit_cost": 1725.2983306492972,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39695411000001103",
+          "cohort": "common_valid",
+          "base_cost": 239116.10027,
+          "current_cost": 177333.11017,
+          "delta": -61782.990099999995,
+          "observed_cost_delta": -61782.990099999995,
+          "cost_complete": true,
+          "components": {
+            "volume": 6672.124117154216,
+            "mix": -17550.546835860263,
+            "quantity": -1497.1204370480893,
+            "unit_cost": -49407.44694424578,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39733011000001106",
+          "cohort": "common_valid",
+          "base_cost": 1484750.65503,
+          "current_cost": 1275089.15789,
+          "delta": -209661.4971400001,
+          "observed_cost_delta": -209661.4971400001,
+          "cost_complete": true,
+          "components": {
+            "volume": 44348.14964108177,
+            "mix": 21750.640842601813,
+            "quantity": -5249.5710687762285,
+            "unit_cost": -270510.71655490744,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39733111000001107",
+          "cohort": "common_valid",
+          "base_cost": 767039.75333,
+          "current_cost": 654393.70067,
+          "delta": -112646.05265999993,
+          "observed_cost_delta": -112646.05265999993,
+          "cost_complete": true,
+          "components": {
+            "volume": 22837.170095276484,
+            "mix": 9422.067708390425,
+            "quantity": -6064.1329471008985,
+            "unit_cost": -138841.15751656584,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39733211000001101",
+          "cohort": "common_valid",
+          "base_cost": 764970.58627,
+          "current_cost": 640697.79268,
+          "delta": -124272.79359000002,
+          "observed_cost_delta": -124272.79359000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 22627.16095537052,
+            "mix": 42492.77776442227,
+            "quantity": -12775.280543269706,
+            "unit_cost": -176617.45176652298,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39824711000001105",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 36.29172,
+          "delta": 36.29172,
+          "observed_cost_delta": 36.29172,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 36.29172,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39832311000001101",
+          "cohort": "common_valid",
+          "base_cost": 10488.16193,
+          "current_cost": 12738.52502,
+          "delta": 2250.363089999999,
+          "observed_cost_delta": 2250.363089999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 371.7534363005284,
+            "mix": 1387.083543194025,
+            "quantity": 561.4655910087605,
+            "unit_cost": -69.93948050331483,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39832411000001108",
+          "cohort": "common_valid",
+          "base_cost": 6862.08503,
+          "current_cost": 8417.977719999999,
+          "delta": 1555.8926899999988,
+          "observed_cost_delta": 1555.8926899999988,
+          "cost_complete": true,
+          "components": {
+            "volume": 244.88797034591894,
+            "mix": 1442.6725083505198,
+            "quantity": -227.843530928067,
+            "unit_cost": 96.17574223162698,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39832511000001107",
+          "cohort": "common_valid",
+          "base_cost": 2316.98693,
+          "current_cost": 2996.79311,
+          "delta": 679.80618,
+          "observed_cost_delta": 679.80618,
+          "cost_complete": true,
+          "components": {
+            "volume": 85.45552569126899,
+            "mix": 831.9195226722449,
+            "quantity": -200.13311074299915,
+            "unit_cost": -37.43575762051504,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:39832611000001106",
+          "cohort": "common_valid",
+          "base_cost": 13290.32311,
+          "current_cost": 15431.94192,
+          "delta": 2141.61881,
+          "observed_cost_delta": 2141.61881,
+          "cost_complete": true,
+          "components": {
+            "volume": 460.45023686903096,
+            "mix": 1966.03600824419,
+            "quantity": -259.16698000262386,
+            "unit_cost": -25.70045511059531,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40509811000001107",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 12.09724,
+          "delta": 12.09724,
+          "observed_cost_delta": 12.09724,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 12.09724,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40510111000001108",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 27.21569,
+          "delta": 27.21569,
+          "observed_cost_delta": 27.21569,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 27.21569,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40510411000001103",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 16.21392,
+          "delta": 16.21392,
+          "observed_cost_delta": 16.21392,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 16.21392,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40575611000001101",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 14.3774,
+          "delta": 14.3774,
+          "observed_cost_delta": 14.3774,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 14.3774,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40576011000001104",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 18.13966,
+          "delta": 18.13966,
+          "observed_cost_delta": 18.13966,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 18.13966,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40917211000001108",
+          "cohort": "common_valid",
+          "base_cost": 2560.063,
+          "current_cost": 4319.46757,
+          "delta": 1759.4045699999997,
+          "observed_cost_delta": 1759.4045699999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 108.9447982928021,
+            "mix": 866.094842353085,
+            "quantity": -76.09518797972812,
+            "unit_cost": 860.4601173338407,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:40917311000001100",
+          "cohort": "common_valid",
+          "base_cost": 1441.90218,
+          "current_cost": 2379.4135699999997,
+          "delta": 937.5113899999997,
+          "observed_cost_delta": 937.5113899999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 60.34808318553564,
+            "mix": 238.9887193877171,
+            "quantity": 271.364663651886,
+            "unit_cost": 366.8099237748609,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:41513911000001106",
+          "cohort": "exited",
+          "base_cost": 6.39622,
+          "current_cost": 0.0,
+          "delta": -6.39622,
+          "observed_cost_delta": -6.39622,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -6.39622,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4171011000001104",
+          "cohort": "common_valid",
+          "base_cost": 16296.90653,
+          "current_cost": 19231.358650000002,
+          "delta": 2934.4521200000017,
+          "observed_cost_delta": 2934.4521200000017,
+          "cost_complete": true,
+          "components": {
+            "volume": 573.8149541479715,
+            "mix": 5273.266998503433,
+            "quantity": -2929.460444675828,
+            "unit_cost": 16.830612024429684,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4171311000001101",
+          "cohort": "common_valid",
+          "base_cost": 12204.5869,
+          "current_cost": 14078.85002,
+          "delta": 1874.2631199999996,
+          "observed_cost_delta": 1874.2631199999996,
+          "cost_complete": true,
+          "components": {
+            "volume": 421.07896312165286,
+            "mix": 1240.1266955906847,
+            "quantity": 213.08993368764777,
+            "unit_cost": -0.03247239998578758,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4172111000001108",
+          "cohort": "common_valid",
+          "base_cost": 4739.736,
+          "current_cost": 5558.92302,
+          "delta": 819.1870200000003,
+          "observed_cost_delta": 819.1870200000003,
+          "cost_complete": true,
+          "components": {
+            "volume": 166.00251874395613,
+            "mix": 1359.9946351414198,
+            "quantity": -707.7585087947291,
+            "unit_cost": 0.9483749093524239,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42297211000001100",
+          "cohort": "common_valid",
+          "base_cost": 103796.25138999999,
+          "current_cost": 278832.98046,
+          "delta": 175036.72907,
+          "observed_cost_delta": 175036.72907,
+          "cost_complete": true,
+          "components": {
+            "volume": 6001.05551761845,
+            "mix": 22161.791866794054,
+            "quantity": -250.30293373870276,
+            "unit_cost": 147124.1846193262,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42297311000001108",
+          "cohort": "common_valid",
+          "base_cost": 67804.36138,
+          "current_cost": 114508.14906,
+          "delta": 46703.787679999994,
+          "observed_cost_delta": 46703.787679999994,
+          "cost_complete": true,
+          "components": {
+            "volume": 2890.9039968199504,
+            "mix": 13515.311977131953,
+            "quantity": -1299.597511393542,
+            "unit_cost": 31597.169217441635,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42297411000001101",
+          "cohort": "common_valid",
+          "base_cost": 26241.06318,
+          "current_cost": 31984.37886,
+          "delta": 5743.31568,
+          "observed_cost_delta": 5743.31568,
+          "cost_complete": true,
+          "components": {
+            "volume": 931.9190159469578,
+            "mix": 3032.02783414948,
+            "quantity": -616.5073944497504,
+            "unit_cost": 2395.876224353312,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42297711000001107",
+          "cohort": "common_valid",
+          "base_cost": 15338.97401,
+          "current_cost": 10528.85033,
+          "delta": -4810.123680000001,
+          "observed_cost_delta": -4810.123680000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 413.40326738710064,
+            "mix": -1599.0580043596808,
+            "quantity": -306.2230845885779,
+            "unit_cost": -3318.245858438843,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42379811000001108",
+          "cohort": "common_valid",
+          "base_cost": 42531.55796,
+          "current_cost": 31448.63415,
+          "delta": -11082.923809999997,
+          "observed_cost_delta": -11082.923809999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 1186.1959146946483,
+            "mix": -2154.389966352562,
+            "quantity": -261.48366703143984,
+            "unit_cost": -9853.246091310639,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42379911000001103",
+          "cohort": "common_valid",
+          "base_cost": 59929.86235,
+          "current_cost": 43046.91078,
+          "delta": -16882.951570000005,
+          "observed_cost_delta": -16882.951570000005,
+          "cost_complete": true,
+          "components": {
+            "volume": 1649.237498862319,
+            "mix": -4655.963356019035,
+            "quantity": -310.9652917344653,
+            "unit_cost": -13565.260421108831,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42380011000001102",
+          "cohort": "common_valid",
+          "base_cost": 87185.11734,
+          "current_cost": 64307.46082,
+          "delta": -22877.656519999997,
+          "observed_cost_delta": -22877.656519999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 2426.82443832209,
+            "mix": -6781.1438139700695,
+            "quantity": -452.38489033486803,
+            "unit_cost": -18070.95225401715,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42381811000001100",
+          "cohort": "common_valid",
+          "base_cost": 107873.85824,
+          "current_cost": 204980.23034,
+          "delta": 97106.37210000001,
+          "observed_cost_delta": 97106.37210000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 4947.484236788942,
+            "mix": 18981.272259061414,
+            "quantity": -635.2815517441037,
+            "unit_cost": 73812.89715589372,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42381911000001105",
+          "cohort": "common_valid",
+          "base_cost": 23255.508560000002,
+          "current_cost": 19885.77529,
+          "delta": -3369.7332700000006,
+          "observed_cost_delta": -3369.7332700000006,
+          "cost_complete": true,
+          "components": {
+            "volume": 692.1846060684875,
+            "mix": -2974.1815364126082,
+            "quantity": -6.249882155502443,
+            "unit_cost": -1081.4864575003776,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42382111000001102",
+          "cohort": "common_valid",
+          "base_cost": 229459.38464,
+          "current_cost": 150397.33285,
+          "delta": -79062.05179,
+          "observed_cost_delta": -79062.05179,
+          "cost_complete": true,
+          "components": {
+            "volume": 6067.789038830939,
+            "mix": -26986.25502529518,
+            "quantity": -1297.8588948448232,
+            "unit_cost": -56845.72690869093,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42382311000001100",
+          "cohort": "common_valid",
+          "base_cost": 279993.71464,
+          "current_cost": 263840.94674,
+          "delta": -16152.767900000035,
+          "observed_cost_delta": -16152.767900000035,
+          "cost_complete": true,
+          "components": {
+            "volume": 8754.018675558793,
+            "mix": -49340.94575260065,
+            "quantity": -2741.9720964498847,
+            "unit_cost": 27176.131273491716,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42616311000001108",
+          "cohort": "common_valid",
+          "base_cost": 8.66901,
+          "current_cost": 7.2005300000000005,
+          "delta": -1.4684799999999996,
+          "observed_cost_delta": -1.4684799999999996,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.25732569299305874,
+            "mix": 1.2072688809210672,
+            "quantity": 0.0,
+            "unit_cost": -2.933074573914125,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:42849311000001102",
+          "cohort": "exited",
+          "base_cost": 4.68633,
+          "current_cost": 0.0,
+          "delta": -4.68633,
+          "observed_cost_delta": -4.68633,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -4.68633,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4380911000001108",
+          "cohort": "common_valid",
+          "base_cost": 41.145019999999995,
+          "current_cost": 37.72181,
+          "delta": -3.4232099999999974,
+          "observed_cost_delta": -3.4232099999999974,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.2661560542165233,
+            "mix": -4.695163302786522,
+            "quantity": 0.0,
+            "unit_cost": 0.005797248570001301,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4381111000001104",
+          "cohort": "common_valid",
+          "base_cost": 17.96895,
+          "current_cost": 9.27248,
+          "delta": -8.69647,
+          "observed_cost_delta": -8.69647,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.46194798710098567,
+            "mix": -13.807694434602546,
+            "quantity": 4.194943267085913,
+            "unit_cost": 0.4543331804156487,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:45020311000001106",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 15.82279,
+          "delta": 15.82279,
+          "observed_cost_delta": 15.82279,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 15.82279,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:45194611000001105",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 244.41617,
+          "delta": 244.41617,
+          "observed_cost_delta": 244.41617,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 244.41617,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:45194711000001101",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 341.49676999999997,
+          "delta": 341.49676999999997,
+          "observed_cost_delta": 341.49676999999997,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 341.49676999999997,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4578811000001107",
+          "cohort": "common_valid",
+          "base_cost": 32.77731,
+          "current_cost": 15.85994,
+          "delta": -16.91737,
+          "observed_cost_delta": -16.91737,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.7659874146426309,
+            "mix": -8.86257131744651,
+            "quantity": -0.5011111375885569,
+            "unit_cost": -8.319674959607562,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4579211000001101",
+          "cohort": "exited",
+          "base_cost": 18.95666,
+          "current_cost": 0.0,
+          "delta": -18.95666,
+          "observed_cost_delta": -18.95666,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -18.95666,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:4580111000001107",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 2.71059,
+          "delta": 2.71059,
+          "observed_cost_delta": 2.71059,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 2.71059,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:484211000001108",
+          "cohort": "common_valid",
+          "base_cost": 37509.87953,
+          "current_cost": 38363.94605,
+          "delta": 854.0665200000003,
+          "observed_cost_delta": 854.0665200000003,
+          "cost_complete": true,
+          "components": {
+            "volume": 1217.1016235024733,
+            "mix": 524.4492106437386,
+            "quantity": -899.096626525264,
+            "unit_cost": 11.612312379052431,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:643911000001108",
+          "cohort": "common_valid",
+          "base_cost": 21177.66031,
+          "current_cost": 17503.778,
+          "delta": -3673.882310000001,
+          "observed_cost_delta": -3673.882310000001,
+          "cost_complete": true,
+          "components": {
+            "volume": 622.5411729962266,
+            "mix": -5034.930861304337,
+            "quantity": 738.6413937008009,
+            "unit_cost": -0.13401539269201143,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:756111000001109",
+          "cohort": "common_valid",
+          "base_cost": 15220.69533,
+          "current_cost": 14918.87903,
+          "delta": -301.8163000000004,
+          "observed_cost_delta": -301.8163000000004,
+          "cost_complete": true,
+          "components": {
+            "volume": 485.7138610858733,
+            "mix": 2072.8388843328357,
+            "quantity": -2873.7571109550768,
+            "unit_cost": 13.388065536369291,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:776811000001104",
+          "cohort": "common_valid",
+          "base_cost": 564.29964,
+          "current_cost": 564.35499,
+          "delta": 0.055350000000089494,
+          "observed_cost_delta": 0.055350000000089494,
+          "cost_complete": true,
+          "components": {
+            "volume": 18.1829637318811,
+            "mix": -99.29053017833802,
+            "quantity": 81.10732517005397,
+            "unit_cost": 0.055591276403044766,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:7943211000001101",
+          "cohort": "common_valid",
+          "base_cost": 27.37394,
+          "current_cost": 18.31722,
+          "delta": -9.056720000000002,
+          "observed_cost_delta": -9.056720000000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.7305788744634881,
+            "mix": -7.19731164884534,
+            "quantity": -1.3763696331987647,
+            "unit_cost": -1.2136175924193848,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:7943411000001102",
+          "cohort": "common_valid",
+          "base_cost": 34.00842,
+          "current_cost": 34.54825,
+          "delta": 0.539830000000002,
+          "observed_cost_delta": 0.539830000000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 1.1002276567074218,
+            "mix": 0.6589149581453947,
+            "quantity": 1.061270491173812,
+            "unit_cost": -2.280583106026626,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:7976411000001108",
+          "cohort": "common_valid",
+          "base_cost": 21.65206,
+          "current_cost": 10.30453,
+          "delta": -11.347529999999999,
+          "observed_cost_delta": -11.347529999999999,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.5035011606253436,
+            "mix": -5.645455831109158,
+            "quantity": 0.0,
+            "unit_cost": -6.2055753295161855,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:859611000001107",
+          "cohort": "common_valid",
+          "base_cost": 338.54235,
+          "current_cost": 395.02138,
+          "delta": 56.47903000000002,
+          "observed_cost_delta": 56.47903000000002,
+          "cost_complete": true,
+          "components": {
+            "volume": 11.754098509120249,
+            "mix": 44.67361028919098,
+            "quantity": 0.0,
+            "unit_cost": 0.051321201688788655,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:9747511000001107",
+          "cohort": "common_valid",
+          "base_cost": 14988.70611,
+          "current_cost": 17810.17721,
+          "delta": 2821.4711000000025,
+          "observed_cost_delta": 2821.4711000000025,
+          "cost_complete": true,
+          "components": {
+            "volume": 525.8486115187842,
+            "mix": 2721.249778467371,
+            "quantity": -426.39271441946295,
+            "unit_cost": 0.7654244333102724,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:9804311000001100",
+          "cohort": "exited",
+          "base_cost": 0.91494,
+          "current_cost": 0.0,
+          "delta": -0.91494,
+          "observed_cost_delta": -0.91494,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 0.0,
+            "exited": -0.91494,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:9804811000001109",
+          "cohort": "common_valid",
+          "base_cost": 42.96791,
+          "current_cost": 10.60626,
+          "delta": -32.361650000000004,
+          "observed_cost_delta": -32.361650000000004,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.8162418370920564,
+            "mix": -23.89334553089783,
+            "quantity": -3.019651643262639,
+            "unit_cost": -6.264894662931595,
+            "entered": 0.0,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        },
+        {
+          "code": "SNOMED:9806311000001106",
+          "cohort": "entered",
+          "base_cost": 0.0,
+          "current_cost": 3.14762,
+          "delta": 3.14762,
+          "observed_cost_delta": 3.14762,
+          "cost_complete": true,
+          "components": {
+            "volume": 0.0,
+            "mix": 0.0,
+            "quantity": 0.0,
+            "unit_cost": 0.0,
+            "entered": 3.14762,
+            "exited": 0.0,
+            "unallocated": 0.0
+          },
+          "reasons": []
+        }
+      ],
+      "cohort_notes": {
+        "counts": {
+          "common_valid": 57,
+          "entered": 14,
+          "exited": 9,
+          "unallocated": 0
+        },
+        "unknown_costs": [],
+        "common_codes": [
+          "SNOMED:108111000001106",
+          "SNOMED:19719311000001104",
+          "SNOMED:19719611000001109",
+          "SNOMED:19722411000001106",
+          "SNOMED:19722511000001105",
+          "SNOMED:20492811000001106",
+          "SNOMED:20494411000001102",
+          "SNOMED:20494711000001108",
+          "SNOMED:20495411000001101",
+          "SNOMED:20528511000001106",
+          "SNOMED:20528611000001105",
+          "SNOMED:20982411000001108",
+          "SNOMED:232011000001102",
+          "SNOMED:35028211000001101",
+          "SNOMED:35028611000001104",
+          "SNOMED:36566411000001105",
+          "SNOMED:36566711000001104",
+          "SNOMED:39693011000001106",
+          "SNOMED:39693111000001107",
+          "SNOMED:39695411000001103",
+          "SNOMED:39733011000001106",
+          "SNOMED:39733111000001107",
+          "SNOMED:39733211000001101",
+          "SNOMED:39832311000001101",
+          "SNOMED:39832411000001108",
+          "SNOMED:39832511000001107",
+          "SNOMED:39832611000001106",
+          "SNOMED:40917211000001108",
+          "SNOMED:40917311000001100",
+          "SNOMED:4171011000001104",
+          "SNOMED:4171311000001101",
+          "SNOMED:4172111000001108",
+          "SNOMED:42297211000001100",
+          "SNOMED:42297311000001108",
+          "SNOMED:42297411000001101",
+          "SNOMED:42297711000001107",
+          "SNOMED:42379811000001108",
+          "SNOMED:42379911000001103",
+          "SNOMED:42380011000001102",
+          "SNOMED:42381811000001100",
+          "SNOMED:42381911000001105",
+          "SNOMED:42382111000001102",
+          "SNOMED:42382311000001100",
+          "SNOMED:42616311000001108",
+          "SNOMED:4380911000001108",
+          "SNOMED:4381111000001104",
+          "SNOMED:4578811000001107",
+          "SNOMED:484211000001108",
+          "SNOMED:643911000001108",
+          "SNOMED:756111000001109",
+          "SNOMED:776811000001104",
+          "SNOMED:7943211000001101",
+          "SNOMED:7943411000001102",
+          "SNOMED:7976411000001108",
+          "SNOMED:859611000001107",
+          "SNOMED:9747511000001107",
+          "SNOMED:9804811000001109"
+        ],
+        "factor_population": "presentations valid in both periods; volume and mix are defined within this common cohort",
+        "entry_exit_meaning": "observed cohort membership, not market entry/exit",
+        "unit_cost_meaning": "effective adjusted actual cost per presentation unit",
+        "unallocated_meaning": "known cost change for invalid factors/adjustments; partial when a cost is unknown",
+        "interpretation": "accounting attribution, not causal effects or achievable savings"
+      },
+      "method": "mean marginal accounting contributions across all 24 factor orders"
+    }
+  },
+  "checks": [
+    {
+      "check": "Configured cohort matches source manifest",
+      "passed": true,
+      "detail": "Change the cohort only with a newly fetched source manifest"
+    },
+    {
+      "check": "Source hash 2024-09",
+      "passed": true,
+      "detail": "epd_2024-09.json.gz"
+    },
+    {
+      "check": "Source hash 2024-10",
+      "passed": true,
+      "detail": "epd_2024-10.json.gz"
+    },
+    {
+      "check": "Source hash 2024-11",
+      "passed": true,
+      "detail": "epd_2024-11.json.gz"
+    },
+    {
+      "check": "Source hash 2024-12",
+      "passed": true,
+      "detail": "epd_2024-12.json.gz"
+    },
+    {
+      "check": "Source hash 2025-01",
+      "passed": true,
+      "detail": "epd_2025-01.json.gz"
+    },
+    {
+      "check": "Source hash 2025-02",
+      "passed": true,
+      "detail": "epd_2025-02.json.gz"
+    },
+    {
+      "check": "Source hash 2025-03",
+      "passed": true,
+      "detail": "epd_2025-03.json.gz"
+    },
+    {
+      "check": "Source hash 2025-04",
+      "passed": true,
+      "detail": "epd_2025-04.json.gz"
+    },
+    {
+      "check": "Source hash 2025-05",
+      "passed": true,
+      "detail": "epd_2025-05.json.gz"
+    },
+    {
+      "check": "Source hash 2025-06",
+      "passed": true,
+      "detail": "epd_2025-06.json.gz"
+    },
+    {
+      "check": "Source hash 2025-07",
+      "passed": true,
+      "detail": "epd_2025-07.json.gz"
+    },
+    {
+      "check": "Source hash 2025-08",
+      "passed": true,
+      "detail": "epd_2025-08.json.gz"
+    },
+    {
+      "check": "Source hash 2025-09",
+      "passed": true,
+      "detail": "epd_2025-09.json.gz"
+    },
+    {
+      "check": "Source hash 2025-10",
+      "passed": true,
+      "detail": "epd_2025-10.json.gz"
+    },
+    {
+      "check": "Source hash 2025-11",
+      "passed": true,
+      "detail": "epd_2025-11.json.gz"
+    },
+    {
+      "check": "Source hash 2025-12",
+      "passed": true,
+      "detail": "epd_2025-12.json.gz"
+    },
+    {
+      "check": "Source hash 2026-01",
+      "passed": true,
+      "detail": "epd_2026-01.json.gz"
+    },
+    {
+      "check": "Source hash 2026-02",
+      "passed": true,
+      "detail": "epd_2026-02.json.gz"
+    },
+    {
+      "check": "Source hash 2026-03",
+      "passed": true,
+      "detail": "epd_2026-03.json.gz"
+    },
+    {
+      "check": "Source hash 2026-04",
+      "passed": true,
+      "detail": "epd_2026-04.json.gz"
+    },
+    {
+      "check": "Source hash 2026-05",
+      "passed": true,
+      "detail": "epd_2026-05.json.gz"
+    },
+    {
+      "check": "Source hash 2026-06",
+      "passed": true,
+      "detail": "epd_2026-06.json.gz"
+    },
+    {
+      "check": "Source hash 2026-07",
+      "passed": true,
+      "detail": "epd_2026-07.json.gz"
+    },
+    {
+      "check": "Source hash 2026-08",
+      "passed": true,
+      "detail": "epd_2026-08.json.gz"
+    },
+    {
+      "check": "Two complete comparable annual periods",
+      "passed": true,
+      "detail": "Adjacent, disjoint 12-month periods exactly cover the 24-month extract: 2024-09–2025-08 vs 2025-09–2026-08"
+    },
+    {
+      "check": "ICB filter",
+      "passed": true,
+      "detail": "QOP"
+    },
+    {
+      "check": "Five normalized statin monotherapies",
+      "passed": true,
+      "detail": "Atorvastatin, Fluvastatin, Pravastatin, Rosuvastatin, Simvastatin"
+    },
+    {
+      "check": "Oral solid presentation filter",
+      "passed": true,
+      "detail": "Source names contain tablet or capsule"
+    },
+    {
+      "check": "Per-item quantity identity",
+      "passed": true,
+      "detail": "TOTAL_QUANTITY = QUANTITY × ITEMS"
+    },
+    {
+      "check": "Source fields complete",
+      "passed": true,
+      "detail": "No required analytical values missing"
+    },
+    {
+      "check": "Positive items and quantities",
+      "passed": true,
+      "detail": "Nonpositive factors are separately handled by the decomposition module"
+    },
+    {
+      "check": "API row reconciliation 2024-09",
+      "passed": true,
+      "detail": "18,043 rows"
+    },
+    {
+      "check": "API items reconciliation 2024-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2024-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2024-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2024-09",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2024-10",
+      "passed": true,
+      "detail": "18,257 rows"
+    },
+    {
+      "check": "API items reconciliation 2024-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2024-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2024-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2024-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2024-11",
+      "passed": true,
+      "detail": "18,085 rows"
+    },
+    {
+      "check": "API items reconciliation 2024-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2024-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2024-11",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2024-11",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2024-12",
+      "passed": true,
+      "detail": "18,122 rows"
+    },
+    {
+      "check": "API items reconciliation 2024-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2024-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2024-12",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2024-12",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-01",
+      "passed": true,
+      "detail": "18,259 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-01",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-02",
+      "passed": true,
+      "detail": "17,853 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-03",
+      "passed": true,
+      "detail": "18,161 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-03",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-04",
+      "passed": true,
+      "detail": "18,073 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-05",
+      "passed": true,
+      "detail": "18,233 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-06",
+      "passed": true,
+      "detail": "18,071 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-07",
+      "passed": true,
+      "detail": "18,368 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-07",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-08",
+      "passed": true,
+      "detail": "17,902 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-08",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-09",
+      "passed": true,
+      "detail": "18,220 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-10",
+      "passed": true,
+      "detail": "18,265 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-11",
+      "passed": true,
+      "detail": "18,034 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-11",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-12",
+      "passed": true,
+      "detail": "18,346 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-01",
+      "passed": true,
+      "detail": "18,182 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-01",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-02",
+      "passed": true,
+      "detail": "17,991 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-03",
+      "passed": true,
+      "detail": "18,329 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-04",
+      "passed": true,
+      "detail": "18,181 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-04",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-05",
+      "passed": true,
+      "detail": "18,136 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-06",
+      "passed": true,
+      "detail": "18,238 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-07",
+      "passed": true,
+      "detail": "18,413 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-08",
+      "passed": true,
+      "detail": "17,943 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-08",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "SQL monthly rollup items",
+      "passed": true,
+      "detail": "SQL mart vs raw extract"
+    },
+    {
+      "check": "SQL monthly rollup nic",
+      "passed": true,
+      "detail": "SQL mart vs raw extract"
+    },
+    {
+      "check": "SQL monthly rollup actual_cost",
+      "passed": true,
+      "detail": "SQL mart vs raw extract"
+    },
+    {
+      "check": "Product keys identify one chemical",
+      "passed": true,
+      "detail": "80 presentation identities"
+    },
+    {
+      "check": "No identical analytical source rows",
+      "passed": true,
+      "detail": "0 duplicate rows; no rows silently removed"
+    },
+    {
+      "check": "Bridge reconciliation all nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000005 GBP"
+    },
+    {
+      "check": "Complete cost totals all nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation all actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000009 GBP"
+    },
+    {
+      "check": "Complete cost totals all actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation all nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation all actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation atorvastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals atorvastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation atorvastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000002 GBP"
+    },
+    {
+      "check": "Complete cost totals atorvastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation atorvastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation atorvastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation fluvastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals fluvastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation fluvastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual -0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals fluvastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation fluvastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation fluvastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation pravastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals pravastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation pravastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals pravastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation pravastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation pravastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation rosuvastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals rosuvastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation rosuvastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals rosuvastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation rosuvastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation rosuvastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation simvastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000001 GBP"
+    },
+    {
+      "check": "Complete cost totals simvastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation simvastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals simvastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation simvastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation simvastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    }
+  ]
+}

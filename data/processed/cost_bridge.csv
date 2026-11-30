@@ -1,0 +1,85 @@
+scope,cost_basis,component,label,contribution
+all,nic,volume,Prescription-item volume,169108.35809915475
+all,nic,mix,Presentation mix,32763.018371286867
+all,nic,quantity,Units per prescription item,-45459.31757767857
+all,nic,unit_cost,Effective cost per unit,-712346.0188927626
+all,nic,entered,Newly observed presentations,797.72
+all,nic,exited,No longer observed presentations,-83.05
+all,nic,unallocated,Undefined factors / adjustments,0.0
+all,actual_cost,volume,Prescription-item volume,143050.14287126466
+all,actual_cost,mix,Presentation mix,31704.175277135575
+all,actual_cost,quantity,Units per prescription item,-38724.02411067699
+all,actual_cost,unit_cost,Effective cost per unit,-464847.062547723
+all,actual_cost,entered,Newly observed presentations,758.6975699999999
+all,actual_cost,exited,No longer observed presentations,-79.11977
+all,actual_cost,unallocated,Undefined factors / adjustments,0.0
+atorvastatin,nic,volume,Prescription-item volume,180282.58613247258
+atorvastatin,nic,mix,Presentation mix,10940.51932415937
+atorvastatin,nic,quantity,Units per prescription item,-32424.87776654044
+atorvastatin,nic,unit_cost,Effective cost per unit,-814370.7076900913
+atorvastatin,nic,entered,Newly observed presentations,0.76
+atorvastatin,nic,exited,No longer observed presentations,-52.6
+atorvastatin,nic,unallocated,Undefined factors / adjustments,0.0
+atorvastatin,actual_cost,volume,Prescription-item volume,151065.32687712615
+atorvastatin,actual_cost,mix,Presentation mix,8307.56734726145
+atorvastatin,actual_cost,quantity,Units per prescription item,-27079.379544322215
+atorvastatin,actual_cost,unit_cost,Effective cost per unit,-647162.9622300653
+atorvastatin,actual_cost,entered,Newly observed presentations,0.73454
+atorvastatin,actual_cost,exited,No longer observed presentations,-50.043600000000005
+atorvastatin,actual_cost,unallocated,Undefined factors / adjustments,0.0
+fluvastatin,nic,volume,Prescription-item volume,-2732.3535333042437
+fluvastatin,nic,mix,Presentation mix,-1363.9000912043662
+fluvastatin,nic,quantity,Units per prescription item,307.89844593615965
+fluvastatin,nic,unit_cost,Effective cost per unit,2115.855178572451
+fluvastatin,nic,entered,Newly observed presentations,0.0
+fluvastatin,nic,exited,No longer observed presentations,0.0
+fluvastatin,nic,unallocated,Undefined factors / adjustments,0.0
+fluvastatin,actual_cost,volume,Prescription-item volume,-2318.6223316269284
+fluvastatin,actual_cost,mix,Presentation mix,-1328.206649880538
+fluvastatin,actual_cost,quantity,Units per prescription item,140.58017283550464
+fluvastatin,actual_cost,unit_cost,Effective cost per unit,1687.214588671962
+fluvastatin,actual_cost,entered,Newly observed presentations,0.0
+fluvastatin,actual_cost,exited,No longer observed presentations,0.0
+fluvastatin,actual_cost,unallocated,Undefined factors / adjustments,0.0
+pravastatin,nic,volume,Prescription-item volume,-10077.222666470283
+pravastatin,nic,mix,Presentation mix,-167.35986953951286
+pravastatin,nic,quantity,Units per prescription item,-1255.831385620801
+pravastatin,nic,unit_cost,Effective cost per unit,-51912.9360783694
+pravastatin,nic,entered,Newly observed presentations,3.3
+pravastatin,nic,exited,No longer observed presentations,-1.66
+pravastatin,nic,unallocated,Undefined factors / adjustments,0.0
+pravastatin,actual_cost,volume,Prescription-item volume,-8222.39096512948
+pravastatin,actual_cost,mix,Presentation mix,-135.67575825699828
+pravastatin,actual_cost,quantity,Units per prescription item,-1024.6947095566966
+pravastatin,actual_cost,unit_cost,Effective cost per unit,-41480.63488705681
+pravastatin,actual_cost,entered,Newly observed presentations,3.14762
+pravastatin,actual_cost,exited,No longer observed presentations,-1.58946
+pravastatin,actual_cost,unallocated,Undefined factors / adjustments,0.0
+rosuvastatin,nic,volume,Prescription-item volume,96806.52251116144
+rosuvastatin,nic,mix,Presentation mix,5172.260759293577
+rosuvastatin,nic,quantity,Units per prescription item,-7117.82345221957
+rosuvastatin,nic,unit_cost,Effective cost per unit,219191.7201817645
+rosuvastatin,nic,entered,Newly observed presentations,790.8199999999999
+rosuvastatin,nic,exited,No longer observed presentations,-7.99
+rosuvastatin,nic,unallocated,Undefined factors / adjustments,0.0
+rosuvastatin,actual_cost,volume,Prescription-item volume,87695.83229548353
+rosuvastatin,actual_cost,mix,Presentation mix,4936.701696926253
+rosuvastatin,actual_cost,quantity,Units per prescription item,-6573.958789444778
+rosuvastatin,actual_cost,unit_cost,Effective cost per unit,256350.239487035
+rosuvastatin,actual_cost,entered,Newly observed presentations,752.10482
+rosuvastatin,actual_cost,exited,No longer observed presentations,-7.61511
+rosuvastatin,actual_cost,unallocated,Undefined factors / adjustments,0.0
+simvastatin,nic,volume,Prescription-item volume,-76714.0194222878
+simvastatin,nic,mix,Presentation mix,-432.63553823766716
+simvastatin,nic,quantity,Units per prescription item,-4949.146802502217
+simvastatin,nic,unit_cost,Effective cost per unit,-67232.50823697227
+simvastatin,nic,entered,Newly observed presentations,2.84
+simvastatin,nic,exited,No longer observed presentations,-20.8
+simvastatin,nic,unallocated,Undefined factors / adjustments,0.0
+simvastatin,actual_cost,volume,Prescription-item volume,-64841.988596707
+simvastatin,actual_cost,mix,Presentation mix,-562.935101858855
+simvastatin,actual_cost,quantity,Units per prescription item,-4168.144740175384
+simvastatin,actual_cost,unit_cost,Effective cost per unit,-34100.63667125879
+simvastatin,actual_cost,entered,Newly observed presentations,2.71059
+simvastatin,actual_cost,exited,No longer observed presentations,-19.8716
+simvastatin,actual_cost,unallocated,Undefined factors / adjustments,0.0

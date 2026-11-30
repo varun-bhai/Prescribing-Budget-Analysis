@@ -1,0 +1,55 @@
+{
+  "engine": "Artifact Tool",
+  "tests": [
+    {
+      "test": "Zero changes",
+      "passed": true,
+      "result": 4993403.34
+    },
+    {
+      "test": "10% volume",
+      "passed": true,
+      "result": 5492743.674000001
+    },
+    {
+      "test": "10% unit cost",
+      "passed": true,
+      "result": 5492743.674000001
+    },
+    {
+      "test": "10% both",
+      "passed": true,
+      "result": 6042018.041400001
+    },
+    {
+      "test": "Minus 100% volume",
+      "passed": true,
+      "result": 0
+    },
+    {
+      "test": "Minus 100% unit cost",
+      "passed": true,
+      "result": 0
+    },
+    {
+      "test": "Blank volume",
+      "passed": true,
+      "result": "n.a."
+    },
+    {
+      "test": "Blank unit cost",
+      "passed": true,
+      "result": "n.a."
+    },
+    {
+      "test": "Below minus 100%",
+      "passed": true,
+      "result": "n.a."
+    }
+  ],
+  "restored_rates": [
+    0,
+    0
+  ],
+  "source_totals_verified": true
+}

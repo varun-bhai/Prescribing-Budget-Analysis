@@ -1,0 +1,979 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "Configured cohort matches source manifest",
+      "passed": true,
+      "detail": "Change the cohort only with a newly fetched source manifest"
+    },
+    {
+      "check": "Source hash 2024-09",
+      "passed": true,
+      "detail": "epd_2024-09.json.gz"
+    },
+    {
+      "check": "Source hash 2024-10",
+      "passed": true,
+      "detail": "epd_2024-10.json.gz"
+    },
+    {
+      "check": "Source hash 2024-11",
+      "passed": true,
+      "detail": "epd_2024-11.json.gz"
+    },
+    {
+      "check": "Source hash 2024-12",
+      "passed": true,
+      "detail": "epd_2024-12.json.gz"
+    },
+    {
+      "check": "Source hash 2025-01",
+      "passed": true,
+      "detail": "epd_2025-01.json.gz"
+    },
+    {
+      "check": "Source hash 2025-02",
+      "passed": true,
+      "detail": "epd_2025-02.json.gz"
+    },
+    {
+      "check": "Source hash 2025-03",
+      "passed": true,
+      "detail": "epd_2025-03.json.gz"
+    },
+    {
+      "check": "Source hash 2025-04",
+      "passed": true,
+      "detail": "epd_2025-04.json.gz"
+    },
+    {
+      "check": "Source hash 2025-05",
+      "passed": true,
+      "detail": "epd_2025-05.json.gz"
+    },
+    {
+      "check": "Source hash 2025-06",
+      "passed": true,
+      "detail": "epd_2025-06.json.gz"
+    },
+    {
+      "check": "Source hash 2025-07",
+      "passed": true,
+      "detail": "epd_2025-07.json.gz"
+    },
+    {
+      "check": "Source hash 2025-08",
+      "passed": true,
+      "detail": "epd_2025-08.json.gz"
+    },
+    {
+      "check": "Source hash 2025-09",
+      "passed": true,
+      "detail": "epd_2025-09.json.gz"
+    },
+    {
+      "check": "Source hash 2025-10",
+      "passed": true,
+      "detail": "epd_2025-10.json.gz"
+    },
+    {
+      "check": "Source hash 2025-11",
+      "passed": true,
+      "detail": "epd_2025-11.json.gz"
+    },
+    {
+      "check": "Source hash 2025-12",
+      "passed": true,
+      "detail": "epd_2025-12.json.gz"
+    },
+    {
+      "check": "Source hash 2026-01",
+      "passed": true,
+      "detail": "epd_2026-01.json.gz"
+    },
+    {
+      "check": "Source hash 2026-02",
+      "passed": true,
+      "detail": "epd_2026-02.json.gz"
+    },
+    {
+      "check": "Source hash 2026-03",
+      "passed": true,
+      "detail": "epd_2026-03.json.gz"
+    },
+    {
+      "check": "Source hash 2026-04",
+      "passed": true,
+      "detail": "epd_2026-04.json.gz"
+    },
+    {
+      "check": "Source hash 2026-05",
+      "passed": true,
+      "detail": "epd_2026-05.json.gz"
+    },
+    {
+      "check": "Source hash 2026-06",
+      "passed": true,
+      "detail": "epd_2026-06.json.gz"
+    },
+    {
+      "check": "Source hash 2026-07",
+      "passed": true,
+      "detail": "epd_2026-07.json.gz"
+    },
+    {
+      "check": "Source hash 2026-08",
+      "passed": true,
+      "detail": "epd_2026-08.json.gz"
+    },
+    {
+      "check": "Two complete comparable annual periods",
+      "passed": true,
+      "detail": "Adjacent, disjoint 12-month periods exactly cover the 24-month extract: 2024-09–2025-08 vs 2025-09–2026-08"
+    },
+    {
+      "check": "ICB filter",
+      "passed": true,
+      "detail": "QOP"
+    },
+    {
+      "check": "Five normalized statin monotherapies",
+      "passed": true,
+      "detail": "Atorvastatin, Fluvastatin, Pravastatin, Rosuvastatin, Simvastatin"
+    },
+    {
+      "check": "Oral solid presentation filter",
+      "passed": true,
+      "detail": "Source names contain tablet or capsule"
+    },
+    {
+      "check": "Per-item quantity identity",
+      "passed": true,
+      "detail": "TOTAL_QUANTITY = QUANTITY × ITEMS"
+    },
+    {
+      "check": "Source fields complete",
+      "passed": true,
+      "detail": "No required analytical values missing"
+    },
+    {
+      "check": "Positive items and quantities",
+      "passed": true,
+      "detail": "Nonpositive factors are separately handled by the decomposition module"
+    },
+    {
+      "check": "API row reconciliation 2024-09",
+      "passed": true,
+      "detail": "18,043 rows"
+    },
+    {
+      "check": "API items reconciliation 2024-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2024-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2024-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2024-09",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2024-10",
+      "passed": true,
+      "detail": "18,257 rows"
+    },
+    {
+      "check": "API items reconciliation 2024-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2024-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2024-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2024-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2024-11",
+      "passed": true,
+      "detail": "18,085 rows"
+    },
+    {
+      "check": "API items reconciliation 2024-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2024-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2024-11",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2024-11",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2024-12",
+      "passed": true,
+      "detail": "18,122 rows"
+    },
+    {
+      "check": "API items reconciliation 2024-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2024-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2024-12",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2024-12",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-01",
+      "passed": true,
+      "detail": "18,259 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-01",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-02",
+      "passed": true,
+      "detail": "17,853 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-03",
+      "passed": true,
+      "detail": "18,161 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-03",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-04",
+      "passed": true,
+      "detail": "18,073 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-05",
+      "passed": true,
+      "detail": "18,233 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-06",
+      "passed": true,
+      "detail": "18,071 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-07",
+      "passed": true,
+      "detail": "18,368 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-07",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-08",
+      "passed": true,
+      "detail": "17,902 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-08",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-09",
+      "passed": true,
+      "detail": "18,220 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-09",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-10",
+      "passed": true,
+      "detail": "18,265 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-10",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-11",
+      "passed": true,
+      "detail": "18,034 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-11",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-11",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2025-12",
+      "passed": true,
+      "detail": "18,346 rows"
+    },
+    {
+      "check": "API items reconciliation 2025-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2025-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2025-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2025-12",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-01",
+      "passed": true,
+      "detail": "18,182 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-01",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-01",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-02",
+      "passed": true,
+      "detail": "17,991 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-02",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-03",
+      "passed": true,
+      "detail": "18,329 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-03",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-04",
+      "passed": true,
+      "detail": "18,181 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-04",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-04",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-05",
+      "passed": true,
+      "detail": "18,136 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-05",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-06",
+      "passed": true,
+      "detail": "18,238 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-06",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-07",
+      "passed": true,
+      "detail": "18,413 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-07",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API row reconciliation 2026-08",
+      "passed": true,
+      "detail": "17,943 rows"
+    },
+    {
+      "check": "API items reconciliation 2026-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API total_quantity reconciliation 2026-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "API nic reconciliation 2026-08",
+      "passed": true,
+      "detail": "difference -0.00000000"
+    },
+    {
+      "check": "API actual_cost reconciliation 2026-08",
+      "passed": true,
+      "detail": "difference 0.00000000"
+    },
+    {
+      "check": "SQL monthly rollup items",
+      "passed": true,
+      "detail": "SQL mart vs raw extract"
+    },
+    {
+      "check": "SQL monthly rollup nic",
+      "passed": true,
+      "detail": "SQL mart vs raw extract"
+    },
+    {
+      "check": "SQL monthly rollup actual_cost",
+      "passed": true,
+      "detail": "SQL mart vs raw extract"
+    },
+    {
+      "check": "Product keys identify one chemical",
+      "passed": true,
+      "detail": "80 presentation identities"
+    },
+    {
+      "check": "No identical analytical source rows",
+      "passed": true,
+      "detail": "0 duplicate rows; no rows silently removed"
+    },
+    {
+      "check": "Bridge reconciliation all nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000005 GBP"
+    },
+    {
+      "check": "Complete cost totals all nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation all actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000009 GBP"
+    },
+    {
+      "check": "Complete cost totals all actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation all nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation all actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation atorvastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals atorvastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation atorvastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000002 GBP"
+    },
+    {
+      "check": "Complete cost totals atorvastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation atorvastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation atorvastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation fluvastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals fluvastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation fluvastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual -0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals fluvastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation fluvastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation fluvastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation pravastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals pravastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation pravastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals pravastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation pravastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation pravastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation rosuvastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals rosuvastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation rosuvastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals rosuvastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation rosuvastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation rosuvastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Bridge reconciliation simvastatin nic",
+      "passed": true,
+      "detail": "bridge residual 0.0000000001 GBP"
+    },
+    {
+      "check": "Complete cost totals simvastatin nic",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Bridge reconciliation simvastatin actual_cost",
+      "passed": true,
+      "detail": "bridge residual 0.0000000000 GBP"
+    },
+    {
+      "check": "Complete cost totals simvastatin actual_cost",
+      "passed": true,
+      "detail": "complete observed costs"
+    },
+    {
+      "check": "Practice contribution reconciliation simvastatin nic",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    },
+    {
+      "check": "Practice contribution reconciliation simvastatin actual_cost",
+      "passed": true,
+      "detail": "Practice costs sum to scope delta"
+    }
+  ],
+  "counts": {
+    "source_rows": 435705,
+    "months": 24,
+    "practices": 523,
+    "presentations": 80,
+    "snomed_fallback_rows": 0,
+    "identical_rows": 0,
+    "bnf_codes": 44
+  }
+}

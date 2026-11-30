@@ -1,0 +1,15 @@
+{
+  "engine": "Node.js VM with minimal in-memory DOM; no network/browser",
+  "default_cost_basis": "actual_cost",
+  "scope_cost_comparisons": 12,
+  "svg_coordinates_finite": true,
+  "search_and_csv_logic": true,
+  "csv_period_labels": true,
+  "csv_unrounded_costs": true,
+  "currency_precision_and_zero": true,
+  "print_hidden_views_selector": true,
+  "tab_selection": true,
+  "quality_rows": 193,
+  "browser_layout_review": "Not performed; calculation/event checks do not verify browser layout.",
+  "responsive_layout": "CSS inspected; geometry not tested in a browser."
+}
