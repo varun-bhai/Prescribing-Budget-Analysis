@@ -1,6 +1,6 @@
 **Prescribing Budget Analysis: Greater Manchester Statins**
 
-**Vishal**
+
 
 I investigate why a prescribing budget changes and which medicine presentations deserve further review. The project combines public NHS prescribing records, SQLite, Python, an interactive HTML dashboard and an Excel scenario workbook. Its central result is an accounting explanation of cost change across prescription-item volume, product mix, units per item and effective unit costs.
 
