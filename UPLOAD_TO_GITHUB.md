@@ -6,6 +6,6 @@ The package contains the 24 monthly public source extracts, provenance manifest,
 
 Use GitHub Desktop or Git for the upload. The ordinary GitHub HTML file view shows source; download `reports/dashboard.html` to use its interactive controls. No public hosting has been configured.
 
-Keep the NHSBSA copyright and Open Government Licence attribution in `DATA_SOURCES.md`, `LICENSE` and the README. The portfolio presentation uses Vishal's name, and clearly distinguishes observed budget changes from hypothetical scenarios.
+Keep the NHSBSA copyright and Open Government Licence attribution in `DATA_SOURCES.md`, `LICENSE` and the README. The portfolio presentation uses Varun's name, and clearly distinguishes observed budget changes from hypothetical scenarios.
 
 Do not upload the outer development folder: it contains local caches, temporary audits and deferred Power BI prototypes. After changing the analysis, regenerate and review the affected deliverables, then run `python scripts/package_project.py` to refresh the upload folder and ZIP.

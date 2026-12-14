@@ -3,12 +3,12 @@ from pathlib import Path
 import nbformat as nbf
 ROOT=Path(__file__).resolve().parents[1]
 nb=nbf.v4.new_notebook()
-nb.metadata.update({'authors':[{'name':'Vishal'}], 'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'}})
+nb.metadata.update({'authors':[{'name':'Varun'}], 'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'}})
 cells=[]
 def md(s): cells.append(nbf.v4.new_markdown_cell(s))
 def code(s): cells.append(nbf.v4.new_code_cell(s))
 md('''# Why did the prescribing budget change?
-**Vishal**
+**Varun**
 
 I analyse five statin monotherapies in Greater Manchester, comparing September 2024–August 2025 with September 2025–August 2026. I separate changes in prescription-item volume, product mix, units per item and effective unit cost, then reconcile the explanation to NHSBSA source totals.
 

@@ -282,7 +282,7 @@ def write_findings(root,report):
     drivers=sorted(zip(FACTORS,LABELS),key=lambda kv:abs(b['components'][kv[0]]),reverse=True)
     top=sorted(s['products'],key=lambda r:abs(r['current_actual_cost']-r['base_actual_cost']),reverse=True)[:8]
     pct=b['delta']/b['base_cost']*100 if b['base_cost'] else 0
-    lines=['# Prescribing budget review','',f"**Vishal** | {report['meta']['icb']}",'',
+    lines=['# Prescribing budget review','',f"**Varun** | {report['meta']['icb']}",'',
         f"Comparison: {report['meta']['base_period']} versus {report['meta']['current_period']}.",'',
         f"Adjusted actual cost changed from **{money(b['base_cost'])}** to **{money(b['current_cost'])}**, a change of **{money(b['delta'])} ({pct:+.1f}%)**. Basic NIC changed by {money(n['delta'])}.",'',
         f"The extract contains {c['source_rows']:,} source rows, {c['practices']:,} practice/organisation codes and {c['presentations']:,} presentation identities across {c['months']} months. This is a defined ICB/statin cohort, not all prescribing or all NHS costs.",'',

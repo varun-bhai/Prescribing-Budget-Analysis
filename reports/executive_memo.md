@@ -1,6 +1,6 @@
 # Prescribing budget review
 
-**Vishal** | NHS GREATER MANCHESTER INTEGRATED CARE BOARD
+**Varun** | NHS GREATER MANCHESTER INTEGRATED CARE BOARD
 
 Comparison: 2024-09 to 2025-08 versus 2025-09 to 2026-08.
 

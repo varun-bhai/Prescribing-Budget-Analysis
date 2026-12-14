@@ -157,6 +157,8 @@
   ],
   "visual_review": "Overview, cost-driver bridge and filtered investigation full-page screenshots reviewed at the available browser size. No clipped content or blank charts observed.",
   "limits": "Representative interactions and available desktop viewport only. File URL launch, print layout, every device and native CSV download were not reviewed. CSV content/event logic is checked separately by the Node DOM harness.",
-  "html_sha256": "b39f90cccca7c0978c2f8e9d86846e53e89956a5b8f0579f9ce4d3d9dc04b090",
+  "original_test_html_sha256": "b39f90cccca7c0978c2f8e9d86846e53e89956a5b8f0579f9ce4d3d9dc04b090",
+  "html_sha256": "44f0c54caf0f2c03e42d8e01ceb03b7cca716f6ea2724a4dd94e744f2cd09528",
+  "byline_check": "The original checks above refer to the earlier build. The updated dashboard was checked in Chrome for the Varun credit, filters, navigation and CSV download.",
   "independent_totals_comparison": "All 12 browser-rendered scope/cost combinations match metrics.json or chemical_cost_changes.csv within rounding tolerance; 24 monthly points and nine bridge bars per selection."
 }
